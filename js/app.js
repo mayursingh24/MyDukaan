@@ -1944,7 +1944,7 @@ class AppController {
   renderSettingsView(container) {
     const db = DB.getData();
     const shop = db.shop || {};
-    const theme = db.theme || 'dark';
+    const theme = db.theme || 'light';
     const accent = db.accent || 'blue';
     const isSound = db.soundEnabled !== false;
     const hasOwnerPin = Boolean(db.ownerPinHash);
@@ -3102,7 +3102,7 @@ class AppController {
 
   // Theme Toggle (Dark <-> Light)
   toggleTheme() {
-    const current = document.documentElement.getAttribute('data-theme') || 'dark';
+    const current = document.documentElement.getAttribute('data-theme') || 'light';
     const next = current === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
     const db = DB.getData();
@@ -3113,7 +3113,7 @@ class AppController {
 
   applyTheme() {
     const db = DB.getData();
-    const theme = db.theme || 'dark';
+    const theme = db.theme || 'light';
     const accent = db.accent || 'blue';
     document.documentElement.setAttribute('data-theme', theme);
     document.documentElement.setAttribute('data-accent', accent);

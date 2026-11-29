@@ -143,10 +143,11 @@
 .pos-search-input {
   width: 100%;
   padding-left: 38px;
-  padding-right: 14px;
+  padding-right: 16px;
   height: 42px;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-full);
   font-size: 13.5px;
+  background-color: var(--bg-surface);
 }
 
 .category-chips {
@@ -182,7 +183,7 @@
 
 .cat-chip.active {
   background: var(--primary);
-  color: #FFFFFF;
+  color: var(--text-inverse);
   border-color: var(--primary);
   font-weight: 600;
 }
@@ -197,11 +198,11 @@
 .pos-prod-card {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 12px;
+  border-radius: var(--radius-lg);
+  padding: 14px;
   min-width: 0;
   cursor: pointer;
-  transition: transform 0.12s, border-color 0.12s, background-color 0.12s;
+  transition: border-color 0.15s, background-color 0.15s;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -209,13 +210,12 @@
 }
 
 .pos-prod-card:hover {
-  transform: translateY(-2px);
   border-color: var(--border-focus);
   background-color: var(--bg-card-hover);
 }
 
 .pos-prod-card:active {
-  transform: scale(0.98);
+  transform: scale(0.985);
 }
 
 .pos-prod-top {
@@ -269,9 +269,12 @@
 }
 
 .pos-prod-save {
-  color: var(--success);
-  font-weight: 600;
-  font-size: 10px;
+  background: var(--primary);
+  color: var(--text-inverse);
+  font-weight: 700;
+  font-size: 9.5px;
+  padding: 2px 7px;
+  border-radius: var(--radius-full);
 }
 
 .pos-prod-price-row {

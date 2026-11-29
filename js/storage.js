@@ -295,7 +295,7 @@ class StorageEngine {
           voiceLang: localStorage.getItem('mydukaan24_voice_lang') || "hi-IN",
           ownerPinHash: "",
           geminiKey: "",
-          theme: "dark",
+          theme: "light",
           accent: "blue",
           language: "en",
           soundEnabled: true
@@ -680,7 +680,7 @@ class StorageEngine {
       voiceLang: localStorage.getItem('mydukaan24_voice_lang') || "hi-IN",
       ownerPinHash: "",
       geminiKey: "",
-      theme: "dark",
+      theme: "light",
       accent: "blue",
       language: "en",
       soundEnabled: true

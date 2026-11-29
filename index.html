@@ -3,64 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>MyDukaan24 — Live Cloud Retail OS, Smart POS & Gemini AI</title>
-  <meta name="description" content="MyDukaan24 by Mayur Singh — Live Cloud Retail OS featuring high-speed POS billing, dynamic UPI QR, barcode vision, Udhaar Khata, and live Gemini 3.8 AI Copilot." />
+  <title>MyDukaan24 — Retail Operating System &amp; Smart POS</title>
+  <meta name="description" content="MyDukaan24 by Mayur Singh — Offline-first Retail OS featuring high-speed POS billing, loose-weight checkout, Dynamic UPI QR, Udhaar Khata, and Gemini AI." />
   <link rel="icon" type="image/jpeg" href="assets/LOGO.jpeg" />
   <link rel="alternate icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="apple-touch-icon" href="assets/LOGO.jpeg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/landing.css?v=9.3" />
+  <link rel="stylesheet" href="css/landing.css?v=10.0" />
   <link rel="manifest" href="manifest.json" />
 </head>
 <body>
   <div class="lp-scroll-progress" id="lp-scroll-progress" aria-hidden="true"></div>
 
-  <!-- Ambient Perspective Grid & Orbital Aurora -->
-  <div class="lp-bg-ambient" aria-hidden="true">
-    <div class="lp-bg-grid"></div>
-    <div class="lp-aura lp-aura-1"></div>
-    <div class="lp-aura lp-aura-2"></div>
-    <div class="lp-aura lp-aura-3"></div>
-  </div>
-
   <div class="lp-shell">
-    <!-- Floating Frosted Navbar -->
+    <!-- Clean Top Navigation -->
     <div class="lp-navbar-wrapper">
       <header class="lp-navbar">
         <div class="lp-brand" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
           <div class="lp-brand-visual">
             <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" class="brand-logo-img" alt="MyDukaan24 Store Logo" />
-            <img src="assets/logo.svg" class="brand-svg-mini" alt="MD24 Vector Emblem" />
           </div>
           <div class="lp-brand-name">
             <span>MyDukaan24</span>
-            <span class="lp-brand-tag"><span class="lp-pulse-dot" style="width:6px;height:6px;"></span> LIVE</span>
+            <span class="lp-brand-tag"><span class="lp-pulse-dot"></span> v9.3</span>
           </div>
         </div>
 
         <nav class="lp-nav-links" aria-label="Primary Navigation">
-          <a href="#showcase" class="lp-nav-link">Live Terminal</a>
-          <a href="#engines" class="lp-nav-link">Engines</a>
-          <a href="#impact" class="lp-nav-link">ROI Impact</a>
-          <a href="#download" class="lp-nav-link">Mobile &amp; APK</a>
-          <a href="#connect" class="lp-nav-link">Connect</a>
+          <a href="#showcase" class="lp-nav-link">Terminal</a>
+          <a href="#engines" class="lp-nav-link">Capabilities</a>
+          <a href="#impact" class="lp-nav-link">Estimator</a>
+          <a href="#download" class="lp-nav-link">Mobile App</a>
+          <a href="#connect" class="lp-nav-link">Contact</a>
         </nav>
 
         <div class="lp-nav-actions">
-          <button type="button" id="lp-nav-auth-btn" class="lp-nav-auth-btn btn-sheen" onclick="LandingAuth.openModal('signin')">
-            <span class="lp-auth-text-full">🔐 Sign In / Join</span>
-            <span class="lp-auth-text-short">🔐 Login</span>
+          <button type="button" id="lp-nav-auth-btn" class="lp-nav-auth-btn" onclick="LandingAuth.openModal('signin')">
+            <span class="lp-auth-text-full">Sign In</span>
+            <span class="lp-auth-text-short">Login</span>
           </button>
-          <a href="app.html" class="lp-nav-cta btn-sheen">
-            <span class="lp-cta-text-full">⚡ Open Live POS →</span>
-            <span class="lp-cta-text-short">⚡ Open POS</span>
+          <a href="app.html" class="lp-nav-cta">
+            <span class="lp-cta-text-full">Open POS</span>
+            <span class="lp-cta-text-short">POS</span>
           </a>
           <button type="button" class="lp-mobile-menu-toggle" id="lp-mobile-toggle" onclick="toggleLandingMobileNav()" aria-label="Open Navigation Menu">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="3" y1="6" x2="21" y2="6"></line>
               <line x1="3" y1="12" x2="21" y2="12"></line>
               <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -75,133 +66,143 @@
       <div class="lp-mobile-drawer-header">
         <div class="lp-brand">
           <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" class="brand-logo-img" alt="MyDukaan24" />
-          <div class="lp-brand-name">MyDukaan24 <span class="lp-brand-tag">LIVE</span></div>
+          <div class="lp-brand-name">MyDukaan24</div>
         </div>
         <button type="button" onclick="toggleLandingMobileNav()" class="lp-auth-close" aria-label="Close Menu">✕</button>
       </div>
 
       <div class="lp-mobile-drawer-links">
-        <a href="#showcase" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>⚡ Live Online POS &amp; Gemini AI</span><span>→</span></a>
-        <a href="#engines" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>🧩 Five Core Retail Engines</span><span>→</span></a>
-        <a href="#impact" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>📈 Interactive Store Profit Simulator</span><span>→</span></a>
-        <a href="#download" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>📱 Web Cloud &amp; Android APK</span><span>↓</span></a>
-        <a href="#connect" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>💬 Direct WhatsApp Connect</span><span>→</span></a>
+        <a href="#showcase" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Live POS &amp; AI Terminal</span><span>→</span></a>
+        <a href="#engines" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Ten Retail Engines</span><span>→</span></a>
+        <a href="#impact" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Store Profit Estimator</span><span>→</span></a>
+        <a href="#download" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Web PWA &amp; Android APK</span><span>↓</span></a>
+        <a href="#connect" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Direct Support</span><span>→</span></a>
       </div>
 
       <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding-top: 16px; border-top: 1px solid var(--lp-border);">
-        <button type="button" id="lp-drawer-auth-btn" class="lp-btn btn-cta-emerald btn-sheen" style="width: 100%;" onclick="toggleLandingMobileNav(); LandingAuth.openModal('signin');">
-          🔐 Sign In / Create Store Account
+        <button type="button" id="lp-drawer-auth-btn" class="lp-btn btn-cta-glass" style="width: 100%;" onclick="toggleLandingMobileNav(); LandingAuth.openModal('signin');">
+          Sign In / Create Store Account
         </button>
-        <a href="app.html" class="lp-btn btn-cta-primary btn-sheen" style="width: 100%;">
-          🚀 Open Live Web POS Terminal →
+        <a href="app.html" class="lp-btn btn-cta-primary" style="width: 100%;">
+          Open Web POS Terminal →
         </a>
         <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-btn btn-cta-amber" style="width: 100%;">
-          🤖 Download Android APK
+          Download Android APK
         </a>
       </div>
     </div>
 
     <main>
       <!-- ================================================================
-           1. SPLIT KINETIC HERO STAGE WITH FLAGSHIP 3D LOGO COCKPIT
+           1. EDITORIAL HERO STAGE (Ref 1 + Ref 2 Inspired)
            ================================================================ -->
       <section class="lp-hero">
+        <div class="lp-hero-watermark" aria-hidden="true">MyDukaan</div>
         <div class="lp-container">
           <div class="lp-hero-grid">
             <div class="lp-hero-copy">
-              <div class="lp-live-pill">
-                <span class="lp-pulse-dot"></span>
-                <span>ONLINE RETAIL OS • GEMINI 3.8 FLASH + LIVE CLOUD SYNC</span>
-              </div>
+              <div class="lp-hero-index">(01) RETAIL OPERATING SYSTEM</div>
 
               <h1 class="lp-hero-h1">
-                One Live Operating System for <span class="lp-gradient-word">High-Velocity Retail</span>
+                Make Space For Smarter Counter Billing.
               </h1>
 
               <p class="lp-hero-sub">
-                Sub-second barcode billing, instant Dynamic UPI QR settlement, automated WhatsApp Khata recovery, and live Gemini 3.8 store intelligence — crafted by <strong>Mayur Singh</strong> for modern Indian commerce.
+                Sub-second offline-first POS, loose-weight decimal checkout, dynamic UPI QR, Udhaar Khata, and practical Gemini AI — built for neighborhood Indian stores.
               </p>
 
               <div class="lp-hero-actions">
-                <a href="app.html" id="lp-hero-launch-btn" class="lp-btn btn-cta-primary btn-sheen">
-                  ⚡ Launch Live Web POS →
+                <a href="app.html" id="lp-hero-launch-btn" class="lp-btn btn-cta-primary">
+                  Launch Web POS →
                 </a>
-                <button type="button" id="lp-hero-auth-btn" class="lp-btn btn-cta-emerald btn-sheen" onclick="LandingAuth.openModal('signin')">
-                  🔐 Sign In / Create Store
+                <button type="button" id="lp-hero-auth-btn" class="lp-btn btn-cta-glass" onclick="LandingAuth.openModal('signin')">
+                  Sign In / Create Store
                 </button>
                 <a href="#showcase" class="lp-btn btn-cta-glass">
-                  ✨ Try Live Terminal ↓
-                </a>
-                <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-btn btn-cta-amber btn-sheen">
-                  🤖 Download APK
+                  Try Interactive Demo
                 </a>
               </div>
 
               <div class="lp-hero-account-bar" id="lp-hero-account-bar">
-                <span class="lp-pulse-dot" style="width:7px;height:7px;"></span>
-                <span><strong>Live Cloud Store:</strong></span>
+                <span class="lp-pulse-dot"></span>
+                <span><strong>Cloud Store:</strong></span>
                 <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signin')">Sign In</button>
                 <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signup')">Create Account</button>
-                <a href="#showcase" class="lp-inline-action" style="background: rgba(16,185,129,0.2); border-color: rgba(52,211,153,0.5);">Live AI Demo ↓</a>
+                <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-inline-action">Android APK ↓</a>
               </div>
 
               <div class="lp-hero-stats-row">
                 <div class="lp-hero-stat">
-                  <div class="lp-hero-stat-val tabular-nums" style="color: #34D399;" data-count="0.28" data-suffix="s">0.28s</div>
-                  <div class="lp-hero-stat-lbl">Barcode Scan Lock</div>
+                  <div class="lp-hero-stat-val tabular-nums" data-count="0" data-suffix="ms">0 ms</div>
+                  <div class="lp-hero-stat-lbl">Offline Counter Write</div>
                 </div>
                 <div class="lp-hero-stat">
-                  <div class="lp-hero-stat-val tabular-nums" style="color: #60A5FA;">LIVE API</div>
-                  <div class="lp-hero-stat-lbl">Gemini 3.8 Copilot</div>
+                  <div class="lp-hero-stat-val tabular-nums">16 Langs</div>
+                  <div class="lp-hero-stat-lbl">Voice Cart NLU</div>
                 </div>
                 <div class="lp-hero-stat">
-                  <div class="lp-hero-stat-val tabular-nums" style="color: #FB923C;">24×7</div>
-                  <div class="lp-hero-stat-lbl">Cloud + UPI Ready</div>
+                  <div class="lp-hero-stat-val tabular-nums">GSTR-1</div>
+                  <div class="lp-hero-stat-lbl">&amp; TallyPrime XML</div>
                 </div>
               </div>
             </div>
 
-            <!-- Right Showcase: Animated 3D Storefront Crest & Vector Logo Cockpit -->
-            <div class="lp-crest-stage">
-              <div class="lp-crest-card" id="lp-hero-crest-card">
-                <div class="lp-crest-topbar">
-                  <div class="lp-svg-badge-lockup">
-                    <img src="assets/logo.svg" alt="MD24 Vector Core" />
-                    <span>MD24 Cloud Core</span>
-                  </div>
-                  <span class="lp-brand-tag"><span class="lp-pulse-dot" style="width:6px;height:6px;"></span> ONLINE ACTIVE</span>
+            <!-- Right Showcase: Clean Realistic Product + Analytics Previews -->
+            <div class="lp-preview-stage">
+              <!-- Card 1: Ref 1 Organic Moss Spotlight + Catalog -->
+              <div class="lp-device-card lp-device-card-moss">
+                <div class="lp-device-head">
+                  <span class="lp-device-title">Quick Catalog</span>
+                  <span class="lp-device-circle-btn">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+                  </span>
                 </div>
-
-                <div class="lp-crest-emblem-wrap">
-                  <div class="lp-orbit-chip lp-orbit-tl">📷 Vision 890</div>
-                  <div class="lp-orbit-chip lp-orbit-tr">💳 Instant UPI</div>
-                  <div class="lp-orbit-chip lp-orbit-bl">☁️ Cloud Sync</div>
-                  <div class="lp-orbit-chip lp-orbit-br">✨ Gemini 3.8</div>
-
-                  <div class="lp-crest-ring">
-                    <div class="lp-crest-ring-inner">
-                      <img src="assets/LOGO.jpeg" alt="MyDukaan24 Flagship Brand Emblem" class="lp-crest-main-logo" />
-                    </div>
+                <div style="font-size: 18px; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 10px;">
+                  Loose Weight &amp; MRP Ready
+                </div>
+                <div class="lp-moss-spotlight">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <span style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">89017251</span>
+                    <span class="lp-moss-badge">-10%</span>
+                  </div>
+                  <div style="font-size: 14px; font-weight: 700;">Aashirvaad Atta 5kg</div>
+                  <div style="font-size: 18px; font-weight: 800; font-family: var(--font-mono); margin: 4px 0 8px;">₹235</div>
+                  <div style="display: flex; justify-content: center; gap: 4px;">
+                    <span style="font-size: 10px; padding: 2px 7px; border-radius: 99px; background: var(--lp-bg); font-weight: 600;">500g</span>
+                    <span style="font-size: 10px; padding: 2px 7px; border-radius: 99px; background: var(--lp-ink); color: #fff; font-weight: 600;">1kg</span>
+                    <span style="font-size: 10px; padding: 2px 7px; border-radius: 99px; background: var(--lp-bg); font-weight: 600;">5kg</span>
                   </div>
                 </div>
+                <a href="app.html" style="display: block; text-align: center; background: #FFFFFF; color: var(--lp-ink); padding: 9px; border-radius: 99px; font-size: 12px; font-weight: 700;">
+                  Open Terminal
+                </a>
+              </div>
 
-                <div class="lp-crest-telemetry">
-                  <div style="min-width: 0;">
-                    <div style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">PRODUCTION STREAM</div>
-                    <div style="font-size: 14px; font-weight: 800; color: #FFFFFF;">MyDukaan24 • Lucknow HQ</div>
-                    <div style="font-size: 11.5px; color: #34D399; font-weight: 600;">Engineered by Mayur Singh</div>
+              <!-- Card 2: Ref 2 Clean Analytics & Customer Telemetry -->
+              <div class="lp-device-card">
+                <div class="lp-device-head">
+                  <span class="lp-device-title">Dashboard</span>
+                  <span class="lp-device-circle-btn">↗</span>
+                </div>
+                <div class="lp-mini-kpi">
+                  <div class="lp-mini-kpi-label">AVERAGE SALES</div>
+                  <div class="lp-mini-kpi-num">
+                    <span>₹1,38,965</span>
+                    <span class="lp-trend-pill-up">+1.8%</span>
                   </div>
-                  <svg class="lp-crest-spark" viewBox="0 0 110 34" fill="none" aria-hidden="true">
-                    <defs>
-                      <linearGradient id="sparkLine" x1="0" y1="0" x2="110" y2="0">
-                        <stop offset="0%" stop-color="#3B82F6" />
-                        <stop offset="50%" stop-color="#10B981" />
-                        <stop offset="100%" stop-color="#F97316" />
-                      </linearGradient>
-                    </defs>
-                    <path d="M2 28 L20 22 L34 25 L52 13 L68 17 L88 6 L108 9" stroke="url(#sparkLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-                    <circle cx="108" cy="9" r="4" fill="#F97316" />
-                  </svg>
+                </div>
+                <svg viewBox="0 0 220 56" style="width: 100%; height: 56px; margin-bottom: 10px;" aria-hidden="true">
+                  <path d="M4 46 L40 34 L76 38 L112 22 L148 26 L184 12 L216 8" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="216" cy="8" r="3.5" fill="#111315" />
+                </svg>
+                <div style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--lp-text-muted); margin-bottom: 4px;">Recent Activity</div>
+                <div class="lp-mini-list-row">
+                  <span><strong>Ramesh S.</strong> • UPI</span>
+                  <span class="lp-trend-pill-up">Completed</span>
+                </div>
+                <div class="lp-mini-list-row">
+                  <span><strong>Anil G.</strong> • Khata</span>
+                  <span style="font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 99px; background: var(--lp-warning-bg); color: var(--lp-warning);">Pending</span>
                 </div>
               </div>
             </div>
@@ -210,111 +211,17 @@
       </section>
 
       <!-- ================================================================
-           2. OFFICIAL BRAND & ECOSYSTEM INFINITE MARQUEE
+           2. INTERACTIVE SANDBOX (POS + GEMINI AI + ANALYTICS)
            ================================================================ -->
-      <section class="lp-marquee-section" aria-label="Ecosystem Integrations">
-        <div class="lp-marquee-label">Native Brand Crest, Payment Rails &amp; Live Cloud Stack</div>
-        <div class="lp-marquee-viewport">
-          <div class="lp-marquee-track">
-            <!-- Set 1 -->
-            <div class="lp-logo-pill" style="border-color: rgba(249,115,22,0.55);">
-              <img src="assets/LOGO.jpeg" alt="MyDukaan24" />
-              <span>MyDukaan 24 OS</span>
-            </div>
-            <div class="lp-logo-pill" style="border-color: rgba(59,130,246,0.55);">
-              <img src="assets/logo.svg" alt="MD24 Vector" />
-              <span>MD24 Brand Emblem</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#5F259F"/><path d="M9 7h4.2c1.8 0 2.8.9 2.8 2.4 0 1.6-1 2.5-2.8 2.5H11v4.8H9V7zm2 3.3h2c.8 0 1.2-.3 1.2-.9s-.4-.9-1.2-.9h-2v1.8z" fill="#fff"/></svg>
-              <span>PhonePe UPI</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#fff"/><path d="M18.6 12.2c0-.5 0-.9-.1-1.3H12v2.6h3.7c-.2.9-.7 1.6-1.4 2.1v1.7h2.3c1.3-1.2 2-3 2-5.1z" fill="#4285F4"/><path d="M12 19c1.9 0 3.4-.6 4.6-1.7l-2.3-1.7c-.6.4-1.4.7-2.3.7-1.8 0-3.3-1.2-3.8-2.8H5.8v1.8C7 17.6 9.3 19 12 19z" fill="#34A853"/><path d="M8.2 13.5c-.1-.4-.2-.9-.2-1.5s.1-1.1.2-1.5V8.7H5.8C5.3 9.7 5 10.8 5 12s.3 2.3.8 3.3l2.4-1.8z" fill="#FBBC05"/><path d="M12 7.7c1 0 1.9.3 2.6 1l2-2C15.4 5.6 13.9 5 12 5 9.3 5 7 6.4 5.8 8.7l2.4 1.8c.5-1.6 2-2.8 3.8-2.8z" fill="#EA4335"/></svg>
-              <span>Google Pay</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#002970"/><path d="M5 10h14v2.3H5V10zm0 3.5h14v2.3H5v-2.3z" fill="#00BAF2"/></svg>
-              <span>Paytm QR</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#0F172A"/><polygon points="8,5 15,12 8,19" fill="#FF7722"/><polygon points="12,5 19,12 12,19" fill="#138808"/></svg>
-              <span>BHIM UPI</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#25D366"/><path d="M12 5.5a6.4 6.4 0 0 0-5.5 9.7L5.6 18.5l3.4-.9A6.4 6.4 0 1 0 12 5.5z" fill="#fff"/></svg>
-              <span>WhatsApp Receipts</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#111C38"/><path d="M12 4l2.1 5.9L20 12l-5.9 2.1L12 20l-2.1-5.9L4 12l5.9-2.1L12 4z" fill="#60A5FA"/></svg>
-              <span>Gemini 3.8 Live API</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#1B1F36"/><path d="M6 17L9 6l3 5 3-3 3 9-6 3-6-3z" fill="#FFCA28"/><path d="M12 11l3-3 3 9-6 3v-9z" fill="#FFA000"/></svg>
-              <span>Firebase Cloud Sync</span>
-            </div>
-            <div class="lp-logo-pill">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#16213A"/><path d="M4 7v10M7 7v10M9 7v10M12 7v10M14 7v10M17 7v10M20 7v10" stroke="#34D399" stroke-width="1.6"/></svg>
-              <span>GS1 India Barcode</span>
-            </div>
-
-            <!-- Set 2 (Seamless Loop Duplicate) -->
-            <div class="lp-logo-pill" style="border-color: rgba(249,115,22,0.55);" aria-hidden="true">
-              <img src="assets/LOGO.jpeg" alt="" />
-              <span>MyDukaan 24 OS</span>
-            </div>
-            <div class="lp-logo-pill" style="border-color: rgba(59,130,246,0.55);" aria-hidden="true">
-              <img src="assets/logo.svg" alt="" />
-              <span>MD24 Brand Emblem</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#5F259F"/><path d="M9 7h4.2c1.8 0 2.8.9 2.8 2.4 0 1.6-1 2.5-2.8 2.5H11v4.8H9V7zm2 3.3h2c.8 0 1.2-.3 1.2-.9s-.4-.9-1.2-.9h-2v1.8z" fill="#fff"/></svg>
-              <span>PhonePe UPI</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#fff"/><path d="M18.6 12.2c0-.5 0-.9-.1-1.3H12v2.6h3.7c-.2.9-.7 1.6-1.4 2.1v1.7h2.3c1.3-1.2 2-3 2-5.1z" fill="#4285F4"/><path d="M12 19c1.9 0 3.4-.6 4.6-1.7l-2.3-1.7c-.6.4-1.4.7-2.3.7-1.8 0-3.3-1.2-3.8-2.8H5.8v1.8C7 17.6 9.3 19 12 19z" fill="#34A853"/><path d="M8.2 13.5c-.1-.4-.2-.9-.2-1.5s.1-1.1.2-1.5V8.7H5.8C5.3 9.7 5 10.8 5 12s.3 2.3.8 3.3l2.4-1.8z" fill="#FBBC05"/><path d="M12 7.7c1 0 1.9.3 2.6 1l2-2C15.4 5.6 13.9 5 12 5 9.3 5 7 6.4 5.8 8.7l2.4 1.8c.5-1.6 2-2.8 3.8-2.8z" fill="#EA4335"/></svg>
-              <span>Google Pay</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#002970"/><path d="M5 10h14v2.3H5V10zm0 3.5h14v2.3H5v-2.3z" fill="#00BAF2"/></svg>
-              <span>Paytm QR</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#0F172A"/><polygon points="8,5 15,12 8,19" fill="#FF7722"/><polygon points="12,5 19,12 12,19" fill="#138808"/></svg>
-              <span>BHIM UPI</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#25D366"/><path d="M12 5.5a6.4 6.4 0 0 0-5.5 9.7L5.6 18.5l3.4-.9A6.4 6.4 0 1 0 12 5.5z" fill="#fff"/></svg>
-              <span>WhatsApp Receipts</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#111C38"/><path d="M12 4l2.1 5.9L20 12l-5.9 2.1L12 20l-2.1-5.9L4 12l5.9-2.1L12 4z" fill="#60A5FA"/></svg>
-              <span>Gemini 3.8 Live API</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#1B1F36"/><path d="M6 17L9 6l3 5 3-3 3 9-6 3-6-3z" fill="#FFCA28"/><path d="M12 11l3-3 3 9-6 3v-9z" fill="#FFA000"/></svg>
-              <span>Firebase Cloud Sync</span>
-            </div>
-            <div class="lp-logo-pill" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="7" fill="#16213A"/><path d="M4 7v10M7 7v10M9 7v10M12 7v10M14 7v10M17 7v10M20 7v10" stroke="#34D399" stroke-width="1.6"/></svg>
-              <span>GS1 India Barcode</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           3. LIVE ONLINE COMMAND CENTER (POS + LIVE GEMINI API + ANALYTICS)
-           ================================================================ -->
-      <section class="lp-section lp-reveal" id="showcase">
+      <section class="lp-section" id="showcase">
         <div class="lp-container">
           <div class="lp-section-head">
             <div>
-              <div class="lp-section-tag">⚡ LIVE INTERACTIVE SANDBOX</div>
-              <h2 class="lp-section-h2">Test Billing, Live Gemini AI &amp; Analytics Online</h2>
+              <div class="lp-section-tag">(02) INTERACTIVE SANDBOX</div>
+              <h2 class="lp-section-h2">Test Billing, Gemini AI &amp; Analytics</h2>
             </div>
-            <a href="app.html" class="lp-btn btn-cta-primary btn-sheen">
-              🚀 Enter Full Store App →
+            <a href="app.html" class="lp-btn btn-cta-primary">
+              Enter Full Store App →
             </a>
           </div>
 
@@ -322,38 +229,36 @@
             <div class="lp-terminal-bar">
               <div class="lp-terminal-brand">
                 <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" alt="MyDukaan24 Terminal" />
-                <img src="assets/logo.svg" style="width: 24px; height: 24px; border-radius: 6px;" alt="Vector Emblem" />
                 <div>
-                  <div style="font-size: 13px; font-weight: 800; color: #FFFFFF;">MyDukaan24 Online Counter</div>
-                  <div style="font-size: 11px; color: #34D399; font-family: var(--font-mono);">● Live Server Connected (/api/gemini)</div>
+                  <div style="font-size: 13.5px; font-weight: 700; color: var(--lp-text-primary);">MyDukaan24 Counter</div>
+                  <div style="font-size: 11px; color: var(--lp-success); font-family: var(--font-mono);">Server Connected (/api/gemini)</div>
                 </div>
               </div>
 
               <div class="lp-terminal-tabs" role="tablist">
-                <button type="button" class="lp-term-tab active" data-term-tab="pos" onclick="LiveTerminal.switchTab('pos')">🛒 Live POS &amp; UPI</button>
-                <button type="button" class="lp-term-tab" data-term-tab="ai" onclick="LiveTerminal.switchTab('ai')">✨ Live Gemini AI</button>
-                <button type="button" class="lp-term-tab" data-term-tab="analytics" onclick="LiveTerminal.switchTab('analytics')">📊 P&amp;L Telemetry</button>
+                <button type="button" class="lp-term-tab active" data-term-tab="pos" onclick="LiveTerminal.switchTab('pos')">POS &amp; UPI</button>
+                <button type="button" class="lp-term-tab" data-term-tab="ai" onclick="LiveTerminal.switchTab('ai')">Gemini Copilot</button>
+                <button type="button" class="lp-term-tab" data-term-tab="analytics" onclick="LiveTerminal.switchTab('analytics')">P&amp;L Telemetry</button>
               </div>
             </div>
 
             <div class="lp-terminal-body">
-              <!-- Live Counters Header -->
               <div class="lp-sim-kpi-grid">
                 <div class="lp-sim-kpi-card">
-                  <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">Live Counter Sales</div>
-                  <div id="kpi-rev-counter" class="tabular-nums" style="font-size: 22px; font-weight: 800; color: #34D399; font-family: var(--font-mono); margin-top: 4px;">₹18,450</div>
+                  <div class="lp-mini-kpi-label">COUNTER SALES</div>
+                  <div id="kpi-rev-counter" class="tabular-nums" style="font-size: 22px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 4px;">₹18,450</div>
                 </div>
                 <div class="lp-sim-kpi-card">
-                  <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">Active Cloud SKUs</div>
-                  <div id="kpi-sku-counter" class="tabular-nums" style="font-size: 22px; font-weight: 800; color: #FFFFFF; font-family: var(--font-mono); margin-top: 4px;">240 SKUs</div>
+                  <div class="lp-mini-kpi-label">ACTIVE SKUS</div>
+                  <div id="kpi-sku-counter" class="tabular-nums" style="font-size: 22px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 4px;">240 SKUs</div>
                 </div>
                 <div class="lp-sim-kpi-card">
-                  <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">AI Engine Status</div>
-                  <div style="font-size: 19px; font-weight: 800; color: #60A5FA; font-family: var(--font-mono); margin-top: 5px;">Gemini 3.8</div>
+                  <div class="lp-mini-kpi-label">AI ENGINE</div>
+                  <div style="font-size: 19px; font-weight: 700; color: var(--lp-cobalt); font-family: var(--font-mono); margin-top: 5px;">Gemini 3.8</div>
                 </div>
                 <div class="lp-sim-kpi-card">
-                  <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">UPI Settlement</div>
-                  <div style="font-size: 19px; font-weight: 800; color: #FB923C; font-family: var(--font-mono); margin-top: 5px;">Instant QR</div>
+                  <div class="lp-mini-kpi-label">SETTLEMENT</div>
+                  <div style="font-size: 19px; font-weight: 700; color: var(--lp-moss); font-family: var(--font-mono); margin-top: 5px;">Instant UPI</div>
                 </div>
               </div>
 
@@ -364,16 +269,16 @@
 
                   <div style="min-width: 0;">
                     <div class="lp-pos-toolbar">
-                      <div style="font-size: 13.5px; font-weight: 800; color: #FFFFFF;">📦 Tap Shelf Item or Trigger Laser Scan</div>
+                      <div style="font-size: 13.5px; font-weight: 700; color: var(--lp-text-primary);">Tap Shelf Item or Trigger Laser Scan</div>
                       <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                        <button type="button" class="lp-btn btn-cta-amber" style="min-height: 36px; padding: 7px 14px; font-size: 12px;" onclick="SimPOS.simulateBarcodeGun()">
-                          🏷️ Laser Scan
+                        <button type="button" class="lp-btn btn-cta-primary" style="min-height: 36px; padding: 7px 14px; font-size: 12px;" onclick="SimPOS.simulateBarcodeGun()">
+                          Laser Scan
                         </button>
                         <button type="button" id="sim-audio-btn" class="lp-btn btn-cta-glass" style="min-height: 36px; padding: 7px 13px; font-size: 12px;" onclick="SimPOS.toggleAudio()">
-                          🔊 Sound ON
+                          Sound ON
                         </button>
                         <button type="button" class="lp-btn btn-cta-glass" style="min-height: 36px; padding: 7px 13px; font-size: 12px;" onclick="SimPOS.resetCart()">
-                          ↺ Reset
+                          Reset
                         </button>
                       </div>
                     </div>
@@ -381,72 +286,84 @@
                     <div class="lp-sim-products-grid">
                       <button type="button" class="lp-prod-card" data-pid="p1" onclick="SimPOS.addItem('p1')">
                         <div>
-                          <div style="font-size: 24px; margin-bottom: 4px;">🌾</div>
-                          <div style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Aashirvaad Atta 5kg</div>
-                          <div style="font-size: 10.5px; font-family: var(--font-mono); color: var(--lp-text-muted);">8901030383847</div>
+                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89010303</span>
+                            <span class="lp-moss-badge">-13%</span>
+                          </div>
+                          <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Aashirvaad Atta 5kg</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
-                          <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono);">₹235</span>
+                          <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono);">₹235</span>
                           <span class="lp-add-pill">+ ADD</span>
                         </div>
                       </button>
 
                       <button type="button" class="lp-prod-card" data-pid="p2" onclick="SimPOS.addItem('p2')">
                         <div>
-                          <div style="font-size: 24px; margin-bottom: 4px;">🫙</div>
-                          <div style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Fortune Oil 1L</div>
-                          <div style="font-size: 10.5px; font-family: var(--font-mono); color: var(--lp-text-muted);">8906007280014</div>
+                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89060072</span>
+                            <span class="lp-moss-badge">-14%</span>
+                          </div>
+                          <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Fortune Oil 1L</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
-                          <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono);">₹155</span>
+                          <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono);">₹155</span>
                           <span class="lp-add-pill">+ ADD</span>
                         </div>
                       </button>
 
                       <button type="button" class="lp-prod-card" data-pid="p3" onclick="SimPOS.addItem('p3')">
                         <div>
-                          <div style="font-size: 24px; margin-bottom: 4px;">🧈</div>
-                          <div style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Amul Butter 500g</div>
-                          <div style="font-size: 10.5px; font-family: var(--font-mono); color: var(--lp-text-muted);">8901262010057</div>
+                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89012620</span>
+                            <span class="lp-moss-badge">-5%</span>
+                          </div>
+                          <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Amul Butter 500g</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
-                          <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono);">₹275</span>
+                          <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono);">₹275</span>
                           <span class="lp-add-pill">+ ADD</span>
                         </div>
                       </button>
 
                       <button type="button" class="lp-prod-card" data-pid="p4" onclick="SimPOS.addItem('p4')">
                         <div>
-                          <div style="font-size: 24px; margin-bottom: 4px;">☕</div>
-                          <div style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Tata Tea Gold 500g</div>
-                          <div style="font-size: 10.5px; font-family: var(--font-mono); color: var(--lp-text-muted);">8901052002139</div>
+                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89010520</span>
+                            <span class="lp-moss-badge">-11%</span>
+                          </div>
+                          <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Tata Tea Gold 500g</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
-                          <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono);">₹310</span>
+                          <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono);">₹310</span>
                           <span class="lp-add-pill">+ ADD</span>
                         </div>
                       </button>
 
                       <button type="button" class="lp-prod-card" data-pid="p5" onclick="SimPOS.addItem('p5')">
                         <div>
-                          <div style="font-size: 24px; margin-bottom: 4px;">🧼</div>
-                          <div style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Surf Excel 1kg</div>
-                          <div style="font-size: 10.5px; font-family: var(--font-mono); color: var(--lp-text-muted);">8901030004926</div>
+                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89010300</span>
+                            <span class="lp-moss-badge">-12%</span>
+                          </div>
+                          <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Surf Excel 1kg</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
-                          <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono);">₹140</span>
+                          <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono);">₹140</span>
                           <span class="lp-add-pill">+ ADD</span>
                         </div>
                       </button>
 
                       <button type="button" class="lp-prod-card" data-pid="p6" onclick="SimPOS.addItem('p6')">
                         <div>
-                          <div style="font-size: 24px; margin-bottom: 4px;">🍫</div>
-                          <div style="font-size: 13px; font-weight: 700; color: #FFFFFF;">Dairy Milk Silk</div>
-                          <div style="font-size: 10.5px; font-family: var(--font-mono); color: var(--lp-text-muted);">7622201438902</div>
+                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">76222014</span>
+                            <span class="lp-moss-badge">-14%</span>
+                          </div>
+                          <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Dairy Milk Silk</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
-                          <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono);">₹90</span>
+                          <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono);">₹90</span>
                           <span class="lp-add-pill">+ ADD</span>
                         </div>
                       </button>
@@ -457,7 +374,7 @@
                   <div class="lp-cart-panel">
                     <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
                       <div>
-                        <div style="font-size: 14px; font-weight: 800; color: #FFFFFF;">⚡ Live Bill #INV-2026</div>
+                        <div style="font-size: 14px; font-weight: 700; color: var(--lp-text-primary);">Bill #INV-2026</div>
                         <div style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">Customer: Aarav Traders</div>
                       </div>
                       <span class="lp-brand-tag">Items: <strong id="sim-cart-count">2</strong></span>
@@ -470,69 +387,66 @@
                         <span>MRP Value</span>
                         <span id="sim-mrp-total" class="tabular-nums" style="font-family: var(--font-mono); text-decoration: line-through;">₹450</span>
                       </div>
-                      <div style="display: flex; justify-content: space-between; color: #34D399; font-weight: 700;">
+                      <div style="display: flex; justify-content: space-between; color: var(--lp-success); font-weight: 600;">
                         <span>Direct Savings</span>
                         <span id="sim-discount-val" class="tabular-nums" style="font-family: var(--font-mono);">-₹60</span>
                       </div>
-                      <div style="display: flex; justify-content: space-between; padding-top: 8px; border-top: 1px dashed rgba(148,163,184,0.3); font-size: 16px; font-weight: 800; color: #FFFFFF;">
+                      <div style="display: flex; justify-content: space-between; padding-top: 8px; border-top: 1px dashed var(--lp-border-strong); font-size: 16px; font-weight: 800; color: var(--lp-text-primary);">
                         <span>Payable Total</span>
-                        <span id="sim-grand-total" class="tabular-nums" style="font-family: var(--font-mono); color: #34D399;">₹390</span>
+                        <span id="sim-grand-total" class="tabular-nums" style="font-family: var(--font-mono);">₹390</span>
                       </div>
                     </div>
 
                     <div class="lp-cart-cta-grid">
-                      <button type="button" class="lp-btn btn-cta-emerald" style="min-height: 42px; padding: 9px 12px; font-size: 13px; border-radius: 12px;" onclick="SimPOS.openUPIModal()">
-                        📱 UPI QR Pay
+                      <button type="button" class="lp-btn btn-cta-emerald" style="min-height: 40px; padding: 9px 12px; font-size: 12.5px;" onclick="SimPOS.openUPIModal()">
+                        UPI QR Pay
                       </button>
-                      <button type="button" class="lp-btn btn-cta-primary" style="min-height: 42px; padding: 9px 12px; font-size: 13px; border-radius: 12px;" onclick="SimPOS.openReceiptModal()">
-                        🖨️ 80mm Receipt
+                      <button type="button" class="lp-btn btn-cta-primary" style="min-height: 40px; padding: 9px 12px; font-size: 12.5px;" onclick="SimPOS.openReceiptModal()">
+                        80mm Receipt
                       </button>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <!-- TAB 2: REAL LIVE GEMINI AI COPILOT ONLINE -->
+              <!-- TAB 2: GEMINI COPILOT -->
               <div class="lp-term-pane" id="term-pane-ai">
                 <div class="lp-ai-stage">
                   <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
-                    <div style="display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1 1 200px;">
-                      <img src="assets/logo.svg" style="width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;" alt="Gemini AI Crest" />
-                      <div style="min-width: 0;">
-                        <div style="font-size: 14.5px; font-weight: 800; color: #FFFFFF;">Dukkan Copilot — Live Gemini Interactions API</div>
-                        <div style="font-size: 12px; color: #93C5FD; overflow-wrap: anywhere;">Real-time online response via <code>/api/gemini</code> with live counter cart context</div>
-                      </div>
+                    <div>
+                      <div style="font-size: 14.5px; font-weight: 700; color: var(--lp-text-primary);">Dukaan Copilot — Gemini Interactions API</div>
+                      <div style="font-size: 12px; color: var(--lp-text-secondary);">Live response via <code>/api/gemini</code> with active counter cart context</div>
                     </div>
                     <span id="lp-ai-model-pill" class="lp-brand-tag">Online API Ready</span>
                   </div>
 
                   <div class="lp-ai-chips">
-                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('Suggest 3 high-margin items I should pair with Atta & Cooking Oil at my checkout counter today.')">💡 Suggest High-Margin Combo</button>
-                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('Give me a polite Hindi/Hinglish WhatsApp message to collect pending customer Udhaar smoothly.')">📲 Draft Udhaar WhatsApp</button>
-                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('How can an Indian kirana store increase daily UPI ticket value by 20%?')">📈 Boost Ticket Size</button>
-                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('List 5 fast-moving evening rush snacks that increase repeat footfall.')">🛒 Evening Rush Mix</button>
+                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('Suggest 3 high-margin items I should pair with Atta & Cooking Oil at my checkout counter today.')">Suggest High-Margin Combo</button>
+                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('Give me a polite Hindi/Hinglish WhatsApp message to collect pending customer Udhaar smoothly.')">Draft Udhaar WhatsApp</button>
+                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('How can an Indian kirana store increase daily UPI ticket value by 20%?')">Boost Ticket Size</button>
+                    <button type="button" class="lp-ai-chip" onclick="LiveTerminal.askGemini('List 5 fast-moving evening rush snacks that increase repeat footfall.')">Evening Rush Mix</button>
                   </div>
 
-                  <div class="lp-ai-output" id="lp-ai-output">Tap any prompt chip above or ask your own business question below — responses stream live from Google Gemini 3.8 online!</div>
+                  <div class="lp-ai-output" id="lp-ai-output">Select a prompt above or enter your own store question below to query Gemini 3.8 live.</div>
 
                   <form class="lp-ai-form" onsubmit="event.preventDefault(); LiveTerminal.submitCustomPrompt();">
-                    <input type="text" id="lp-ai-input" class="lp-input" placeholder="Ask Dukkan Copilot live (e.g. 'How do I improve oil margin by 4%?')..." required />
-                    <button type="submit" id="lp-ai-send-btn" class="lp-btn btn-cta-primary btn-sheen">
-                      ✨ Ask Live Gemini →
+                    <input type="text" id="lp-ai-input" class="lp-input" placeholder="Ask Dukaan Copilot (e.g. 'How do I improve oil margin by 4%?')" required />
+                    <button type="submit" id="lp-ai-send-btn" class="lp-btn btn-cta-primary">
+                      Ask Gemini →
                     </button>
                     <a href="app.html" class="lp-btn btn-cta-glass">Open Full Copilot →</a>
                   </form>
                 </div>
               </div>
 
-              <!-- TAB 3: LIVE P&L ANALYTICS TELEMETRY -->
+              <!-- TAB 3: P&L TELEMETRY -->
               <div class="lp-term-pane" id="term-pane-analytics">
                 <div class="lp-analytics-grid">
                   <div class="lp-chart-card">
                     <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;">
                       <div>
-                        <div style="font-size: 12px; color: var(--lp-text-muted); font-family: var(--font-mono);">REVENUE STREAM</div>
-                        <div id="lp-chart-headline" class="tabular-nums" style="font-size: 24px; font-weight: 800; color: #FFFFFF;">₹1,42,890 <span style="font-size: 13px; color: #34D399;">+24.6%</span></div>
+                        <div class="lp-mini-kpi-label">REVENUE STREAM</div>
+                        <div id="lp-chart-headline" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-text-primary); margin-top: 2px;">₹1,42,890 <span class="lp-trend-pill-up">+24.6%</span></div>
                       </div>
                       <div style="display: flex; gap: 6px; flex-wrap: wrap;">
                         <button type="button" class="lp-term-tab active" data-range="today" onclick="LiveTerminal.setChartRange('today')">Today</button>
@@ -543,31 +457,31 @@
                     <svg id="lp-live-chart-svg" viewBox="0 0 460 150" style="width: 100%; height: 150px;" aria-label="Revenue Curve">
                       <defs>
                         <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stop-color="rgba(59,130,246,0.45)" />
-                          <stop offset="100%" stop-color="rgba(59,130,246,0.0)" />
+                          <stop offset="0%" stop-color="rgba(37,99,235,0.18)" />
+                          <stop offset="100%" stop-color="rgba(37,99,235,0.0)" />
                         </linearGradient>
                       </defs>
                       <path id="lp-chart-area" d="M10 120 L85 95 L160 105 L235 60 L310 72 L385 32 L450 22 L450 140 L10 140 Z" fill="url(#chartFill)" />
-                      <path id="lp-chart-line" d="M10 120 L85 95 L160 105 L235 60 L310 72 L385 32 L450 22" fill="none" stroke="#60A5FA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-                      <circle id="lp-chart-dot" cx="450" cy="22" r="5" fill="#10B981" />
+                      <path id="lp-chart-line" d="M10 120 L85 95 L160 105 L235 60 L310 72 L385 32 L450 22" fill="none" stroke="#2563EB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle id="lp-chart-dot" cx="450" cy="22" r="4.5" fill="#111315" />
                     </svg>
                   </div>
 
                   <div class="lp-chart-card">
-                    <div style="font-size: 13.5px; font-weight: 800; color: #FFFFFF; margin-bottom: 14px;">Tender Mix &amp; Net Take-Home</div>
+                    <div style="font-size: 13.5px; font-weight: 700; color: var(--lp-text-primary); margin-bottom: 14px;">Tender Mix &amp; Net Take-Home</div>
                     <div class="lp-bar-row">
                       <div style="display: flex; justify-content: space-between; font-size: 12.5px;"><span>PhonePe / GPay / UPI</span><strong id="bar-val-upi" class="tabular-nums">56%</strong></div>
-                      <div class="lp-bar-track"><div id="bar-fill-upi" class="lp-bar-fill" style="width: 56%; background: linear-gradient(90deg, #10B981, #34D399);"></div></div>
+                      <div class="lp-bar-track"><div id="bar-fill-upi" class="lp-bar-fill" style="width: 56%; background: #2C3F1E;"></div></div>
                     </div>
                     <div class="lp-bar-row">
                       <div style="display: flex; justify-content: space-between; font-size: 12.5px;"><span>Cash Drawer</span><strong id="bar-val-cash" class="tabular-nums">28%</strong></div>
-                      <div class="lp-bar-track"><div id="bar-fill-cash" class="lp-bar-fill" style="width: 28%; background: linear-gradient(90deg, #3B82F6, #60A5FA);"></div></div>
+                      <div class="lp-bar-track"><div id="bar-fill-cash" class="lp-bar-fill" style="width: 28%; background: #111315;"></div></div>
                     </div>
                     <div class="lp-bar-row">
                       <div style="display: flex; justify-content: space-between; font-size: 12.5px;"><span>Card / Digital Khata</span><strong id="bar-val-card" class="tabular-nums">16%</strong></div>
-                      <div class="lp-bar-track"><div id="bar-fill-card" class="lp-bar-fill" style="width: 16%; background: linear-gradient(90deg, #EA580C, #FB923C);"></div></div>
+                      <div class="lp-bar-track"><div id="bar-fill-card" class="lp-bar-fill" style="width: 16%; background: #2563EB;"></div></div>
                     </div>
-                    <a href="app.html" class="lp-btn btn-cta-emerald" style="width: 100%; min-height: 40px; padding: 9px 14px; font-size: 13px; margin-top: 8px;">
+                    <a href="app.html" class="lp-btn btn-cta-primary" style="width: 100%; min-height: 40px; padding: 9px 14px; font-size: 13px; margin-top: 8px;">
                       Open Full P&amp;L Ledger →
                     </a>
                   </div>
@@ -579,17 +493,17 @@
       </section>
 
       <!-- ================================================================
-           4. INTERACTIVE TEN ENGINES ARCHITECTURE STAGE
+           3. TEN SPECIALIZED RETAIL ENGINES
            ================================================================ -->
-      <section class="lp-section lp-reveal" id="engines">
+      <section class="lp-section" id="engines">
         <div class="lp-container">
           <div class="lp-section-head">
             <div>
-              <div class="lp-section-tag">🧩 COMPLETE ARCHITECTURE</div>
+              <div class="lp-section-tag">(03) SYSTEM ARCHITECTURE</div>
               <h2 class="lp-section-h2">Ten Specialized Retail Engines in One URL</h2>
             </div>
-            <button type="button" class="lp-btn btn-cta-emerald" onclick="LandingAuth.openModal('signup')">
-              🔐 Activate Your Store Free
+            <button type="button" class="lp-btn btn-cta-primary" onclick="LandingAuth.openModal('signup')">
+              Activate Free Store
             </button>
           </div>
 
@@ -643,17 +557,17 @@
       </section>
 
       <!-- ================================================================
-           5. INTERACTIVE STORE GROWTH & SPEED ESTIMATOR
+           4. ROI & TIME SAVINGS ESTIMATOR
            ================================================================ -->
-      <section class="lp-section lp-reveal" id="impact">
+      <section class="lp-section" id="impact">
         <div class="lp-container">
           <div class="lp-impact-card">
             <div class="lp-section-head" style="margin-bottom: 18px;">
               <div>
-                <div class="lp-section-tag" style="color: #FB923C;">📈 LIVE ROI SIMULATOR</div>
-                <h2 class="lp-section-h2">Calculate Your Counter Time &amp; Credit Recovery</h2>
+                <div class="lp-section-tag">(04) COUNTER IMPACT</div>
+                <h2 class="lp-section-h2">Estimate Counter Time &amp; Credit Recovery</h2>
               </div>
-              <span id="roi-cust-val" class="lp-brand-tag" style="font-size: 14px; padding: 6px 14px; color: #FFFFFF; background: rgba(249,115,22,0.24); border-color: rgba(251,146,60,0.6);">140 Bills / Day</span>
+              <span id="roi-cust-val" class="lp-brand-tag" style="font-size: 13px; padding: 6px 14px; color: #FFFFFF; background: var(--lp-ink); border-color: var(--lp-ink);">140 Bills / Day</span>
             </div>
 
             <input type="range" min="30" max="500" step="10" value="140" class="lp-slider" id="roi-slider" aria-label="Daily Customer Bills Slider" oninput="updateRoiCalc(this.value)" />
@@ -665,65 +579,64 @@
 
             <div class="lp-impact-kpis">
               <div class="lp-impact-stat">
-                <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">Time Saved / Mo</div>
-                <div id="roi-time-saved" class="tabular-nums" style="font-size: 26px; font-weight: 800; color: #60A5FA; font-family: var(--font-mono); margin-top: 6px;">105 Hours</div>
+                <div class="lp-mini-kpi-label">TIME SAVED / MO</div>
+                <div id="roi-time-saved" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 6px;">105 Hours</div>
               </div>
               <div class="lp-impact-stat">
-                <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">Credit Protected</div>
-                <div id="roi-udh-saved" class="tabular-nums" style="font-size: 26px; font-weight: 800; color: #34D399; font-family: var(--font-mono); margin-top: 6px;">₹22,050</div>
+                <div class="lp-mini-kpi-label">CREDIT PROTECTED</div>
+                <div id="roi-udh-saved" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-success); font-family: var(--font-mono); margin-top: 6px;">₹22,050</div>
               </div>
               <div class="lp-impact-stat">
-                <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">Checkout Velocity</div>
-                <div id="roi-speed-boost" class="tabular-nums" style="font-size: 26px; font-weight: 800; color: #FB923C; font-family: var(--font-mono); margin-top: 6px;">4.2x Faster</div>
+                <div class="lp-mini-kpi-label">CHECKOUT VELOCITY</div>
+                <div id="roi-speed-boost" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-cobalt); font-family: var(--font-mono); margin-top: 6px;">4.2x Faster</div>
               </div>
               <div class="lp-impact-stat">
-                <div style="font-size: 11px; color: var(--lp-text-muted); font-weight: 700; text-transform: uppercase;">Platform Plan</div>
-                <div style="font-size: 26px; font-weight: 800; color: #FFFFFF; font-family: var(--font-mono); margin-top: 6px;">₹0 / Free</div>
+                <div class="lp-mini-kpi-label">PLATFORM PLAN</div>
+                <div style="font-size: 24px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 6px;">₹0 / Free</div>
               </div>
             </div>
 
-            <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; margin-top: 22px;">
-              <button type="button" class="lp-btn btn-cta-emerald" onclick="LandingAuth.openModal('signup')">🔐 Create Free Cloud Store</button>
-              <a href="app.html" class="lp-btn btn-cta-primary btn-sheen">⚡ Launch Live POS Now →</a>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; margin-top: 22px;">
+              <button type="button" class="lp-btn btn-cta-glass" onclick="LandingAuth.openModal('signup')">Create Cloud Store</button>
+              <a href="app.html" class="lp-btn btn-cta-primary">Launch Live POS →</a>
             </div>
           </div>
         </div>
       </section>
 
       <!-- ================================================================
-           6. CLOUD WEB APP + ANDROID APK SUITE (ZERO GUIDES)
+           5. MULTI-DEVICE PWA & ANDROID SUITE
            ================================================================ -->
-      <section class="lp-section lp-reveal" id="download">
+      <section class="lp-section" id="download">
         <div class="lp-container">
           <div class="lp-platform-card">
             <div>
-              <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px;">
-                <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 58px; height: 58px; border-radius: 16px; border: 1.5px solid rgba(249,115,22,0.55); flex-shrink: 0;" alt="MyDukaan24 App Crest" />
-                <img src="assets/logo.svg" style="width: 42px; height: 42px; border-radius: 12px; flex-shrink: 0;" alt="MD24 Vector Logo" />
-                <div style="min-width: 0; flex: 1 1 180px;">
-                  <div class="lp-section-tag" style="margin-bottom: 2px; color: #34D399;">MULTI-DEVICE SUITE</div>
-                  <h2 style="font-family: var(--font-heading); font-size: clamp(22px, 3vw, 30px); font-weight: 800; color: #FFFFFF;">Desktop, Tablet &amp; Android Ready</h2>
+              <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
+                <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 52px; height: 52px; border-radius: 14px; border: 1px solid var(--lp-border); flex-shrink: 0;" alt="MyDukaan24 App Crest" />
+                <div>
+                  <div class="lp-section-tag" style="margin-bottom: 2px;">(05) MULTI-DEVICE SUITE</div>
+                  <h2 style="font-family: var(--font-heading); font-size: clamp(22px, 3vw, 30px); font-weight: 700; color: var(--lp-text-primary); letter-spacing: -0.02em;">Desktop, Tablet &amp; Android Ready</h2>
                 </div>
               </div>
 
-              <p style="font-size: 15px; color: var(--lp-text-secondary); margin-bottom: 22px; max-width: 560px;">
-                Run MyDukaan24 instantly online in any browser or download the Android package for handheld counter billing, Bluetooth thermal receipts, and camera barcode capture.
+              <p style="font-size: 15px; color: var(--lp-text-secondary); margin-bottom: 22px; max-width: 540px;">
+                Run MyDukaan24 instantly in any browser as an offline-capable PWA, or install on handheld Android counters with camera barcode capture and thermal printing.
               </p>
 
-              <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-                <a href="app.html" class="lp-btn btn-cta-primary btn-sheen">⚡ Open Online Web POS →</a>
-                <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-btn btn-cta-amber btn-sheen">🤖 Download Android APK</a>
-                <button type="button" class="lp-btn btn-cta-glass" onclick="LandingAuth.openModal('signin')">🔐 Sign In to Sync</button>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a href="app.html" class="lp-btn btn-cta-primary">Open Web POS →</a>
+                <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-btn btn-cta-amber">Download Android APK</a>
+                <button type="button" class="lp-btn btn-cta-glass" onclick="LandingAuth.openModal('signin')">Sign In to Sync</button>
               </div>
             </div>
 
             <div class="lp-phone-frame">
-              <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 112px; height: 112px; border-radius: 26px; margin: 0 auto 14px; border: 2px solid rgba(249,115,22,0.55); box-shadow: 0 10px 30px rgba(37,99,235,0.4);" alt="MyDukaan24 Mobile Icon" />
-              <div style="font-size: 17px; font-weight: 800; color: #FFFFFF;">MyDukaan24 OS</div>
-              <div style="font-size: 12px; color: #34D399; font-family: var(--font-mono); margin: 4px 0 14px;">Production v9.0 • Online Active</div>
+              <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 88px; height: 88px; border-radius: 20px; margin: 0 auto 14px; border: 2px solid rgba(255,255,255,0.2);" alt="MyDukaan24 Mobile Icon" />
+              <div style="font-size: 17px; font-weight: 700;">MyDukaan24 OS</div>
+              <div style="font-size: 12px; opacity: 0.8; font-family: var(--font-mono); margin: 4px 0 14px;">Production v9.3 • Offline PWA</div>
               <div style="display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;">
-                <span class="lp-brand-tag">Android 8–15+</span>
-                <span class="lp-brand-tag" style="color: #93C5FD; border-color: rgba(96,165,250,0.45); background: rgba(59,130,246,0.18);">Chrome PWA</span>
+                <span style="font-size: 11px; padding: 4px 10px; border-radius: 99px; background: rgba(255,255,255,0.14);">Android 8–15+</span>
+                <span style="font-size: 11px; padding: 4px 10px; border-radius: 99px; background: rgba(255,255,255,0.14);">Chrome PWA</span>
               </div>
             </div>
           </div>
@@ -731,36 +644,36 @@
       </section>
 
       <!-- ================================================================
-           7. COMPACT INQUIRY STRIP & DEVELOPER ATTRIBUTION
+           6. DIRECT INQUIRY & DEVELOPER ATTRIBUTION
            ================================================================ -->
-      <section class="lp-section lp-section-compact lp-reveal" id="connect">
+      <section class="lp-section lp-section-compact" id="connect">
         <div class="lp-container">
           <div class="lp-contact-grid">
             <div class="lp-surface-card">
               <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;">
-                <span class="lp-section-tag" style="margin-bottom: 0; color: #34D399;">💬 QUICK WHATSAPP INQUIRY</span>
-                <span style="font-size: 11.5px; color: var(--lp-text-muted);">Setup help or store onboarding</span>
+                <span class="lp-section-tag" style="margin-bottom: 0;">WHATSAPP INQUIRY</span>
+                <span style="font-size: 12px; color: var(--lp-text-muted);">Setup help or store onboarding</span>
               </div>
               <form class="lp-quick-inquiry-form" onsubmit="event.preventDefault(); LandingContact.submitQuery();">
                 <input type="text" id="contact-name" class="lp-input" placeholder="Your Name &amp; Shop *" required />
                 <input type="text" id="contact-phone" class="lp-input" placeholder="WhatsApp / Question *" required />
-                <button type="submit" class="lp-btn btn-cta-emerald btn-sheen" style="min-height: 40px; padding: 8px 16px; font-size: 13px;">
-                  💬 Send →
+                <button type="submit" class="lp-btn btn-cta-primary" style="min-height: 42px; padding: 8px 18px; font-size: 13px;">
+                  Send →
                 </button>
               </form>
             </div>
 
-            <div class="lp-surface-card lp-dev-compact">
+            <div class="lp-surface-card">
               <div style="display: flex; align-items: center; gap: 10px;">
-                <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 34px; height: 34px; border-radius: 9px; border: 1px solid rgba(59,130,246,0.45);" alt="MyDukaan24" />
+                <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--lp-border);" alt="MyDukaan24" />
                 <div>
-                  <div style="font-size: 13.5px; font-weight: 800; color: #FFFFFF;">Built by Mayur Singh</div>
-                  <div style="font-size: 11.5px; color: var(--lp-text-muted);">Lucknow, India • Support &amp; Feedback</div>
+                  <div style="font-size: 13.5px; font-weight: 700; color: var(--lp-text-primary);">Built by Mayur Singh</div>
+                  <div style="font-size: 12px; color: var(--lp-text-muted);">Lucknow, India • Support &amp; Feedback</div>
                 </div>
               </div>
               <div class="lp-dev-pills">
-                <a href="https://wa.me/916306437348?text=Namaste%20Mayur,%20I%20checked%20MyDukaan24%20live!" target="_blank" class="lp-channel-btn">💬 WhatsApp</a>
-                <a href="mailto:mayur4singhhh@gmail.com" class="lp-channel-btn">📧 Email</a>
+                <a href="https://wa.me/916306437348?text=Namaste%20Mayur,%20I%20checked%20MyDukaan24%20live!" target="_blank" class="lp-channel-btn">WhatsApp</a>
+                <a href="mailto:mayur4singhhh@gmail.com" class="lp-channel-btn">Email</a>
                 <a href="https://github.com/mayursingh24/MyDukaan" target="_blank" class="lp-channel-btn">GitHub</a>
                 <a href="https://linkedin.com/in/mayursingh24" target="_blank" class="lp-channel-btn">LinkedIn</a>
               </div>
@@ -770,27 +683,27 @@
       </section>
     </main>
 
-    <!-- Footer Brand Lockup -->
+    <!-- Footer -->
     <footer class="lp-footer">
       <div class="lp-container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
         <div style="display: flex; align-items: center; gap: 10px;">
-          <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 34px; height: 34px; border-radius: 9px;" alt="MyDukaan24 Footer Logo" />
+          <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--lp-border);" alt="MyDukaan24 Footer Logo" />
           <div>
-            <div style="font-family: var(--font-heading); font-weight: 800; font-size: 14px; color: #FFFFFF;">MyDukaan24 — Live Cloud Retail OS</div>
-            <div style="font-size: 11.5px; color: var(--lp-text-muted);">© 2026 MyDukaan24 • Built by Mayur Singh</div>
+            <div style="font-family: var(--font-heading); font-weight: 700; font-size: 14px; color: var(--lp-text-primary);">MyDukaan24 — Retail Business OS</div>
+            <div style="font-size: 11.5px; color: var(--lp-text-muted);">© 2026 MyDukaan24 • Mayur Singh</div>
           </div>
         </div>
 
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-          <button type="button" class="lp-btn btn-cta-emerald" style="min-height: 36px; padding: 7px 14px; font-size: 12.5px;" onclick="LandingAuth.openModal('signin')">🔐 Sign In / Join</button>
-          <a href="app.html" class="lp-btn btn-cta-primary" style="min-height: 36px; padding: 7px 14px; font-size: 12.5px;">⚡ Open Live POS →</a>
+          <button type="button" class="lp-btn btn-cta-glass" style="min-height: 36px; padding: 7px 14px; font-size: 12.5px;" onclick="LandingAuth.openModal('signin')">Sign In</button>
+          <a href="app.html" class="lp-btn btn-cta-primary" style="min-height: 36px; padding: 7px 14px; font-size: 12.5px;">Open POS →</a>
         </div>
       </div>
     </footer>
   </div>
 
   <!-- ================================================================
-       CLEAN SAAS MODALS (UPI QR, 80MM THERMAL SLIP, LOGIN/SIGNUP)
+       MODALS (UPI QR, 80MM THERMAL SLIP, LOGIN/SIGNUP)
        ================================================================ -->
   <div class="lp-auth-backdrop" id="sim-upi-modal" onclick="if(event.target === this) SimPOS.closeModals()">
     <div class="lp-auth-modal" style="max-width: 390px; text-align: center;">
@@ -802,14 +715,14 @@
         <button type="button" class="lp-auth-close" onclick="SimPOS.closeModals()">✕</button>
       </div>
       <div id="sim-upi-body">
-        <div style="background: #FFFFFF; padding: 12px; border-radius: 14px; display: inline-block; margin-bottom: 12px;">
+        <div style="background: #FFFFFF; padding: 12px; border-radius: 14px; border: 1px solid var(--lp-border); display: inline-block; margin-bottom: 12px;">
           <img id="sim-upi-qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=upi://pay?pa=6306437348@upi%26pn=MyDukaan24%26am=390" alt="UPI QR" style="width: 170px; height: 170px;" />
         </div>
-        <div style="font-size: 17px; font-weight: 800; color: #34D399; font-family: var(--font-mono); margin-bottom: 12px;">
+        <div style="font-size: 17px; font-weight: 800; color: var(--lp-text-primary); font-family: var(--font-mono); margin-bottom: 12px;">
           Payable: <span id="sim-modal-upi-amt">₹390</span>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <button type="button" class="lp-btn btn-cta-emerald" style="flex: 1 1 180px;" onclick="SimPOS.simulatePaymentSuccess()">✓ Confirm Live UPI</button>
+          <button type="button" class="lp-btn btn-cta-emerald" style="flex: 1 1 180px;" onclick="SimPOS.simulatePaymentSuccess()">Confirm Live UPI</button>
           <button type="button" class="lp-btn btn-cta-glass" style="flex: 1 1 90px;" onclick="SimPOS.closeModals()">Close</button>
         </div>
       </div>
@@ -819,27 +732,27 @@
   <div class="lp-auth-backdrop" id="sim-receipt-modal" onclick="if(event.target === this) SimPOS.closeModals()">
     <div class="lp-auth-modal" style="max-width: 360px;">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
-        <span style="font-size: 13px; font-weight: 700; color: #93C5FD;">80mm Branded Thermal Slip</span>
+        <span style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">80mm Branded Thermal Slip</span>
         <button type="button" class="lp-auth-close" onclick="SimPOS.closeModals()">✕</button>
       </div>
       <div class="lp-sim-receipt-paper">
         <div style="text-align: center; border-bottom: 1px dashed #64748B; padding-bottom: 10px; margin-bottom: 10px;">
           <img src="assets/logo.svg" style="width: 30px; height: 30px; margin: 0 auto 6px; border-radius: 7px;" alt="MD24 Crest" />
           <div style="font-weight: 800; font-size: 14px;">MYDUKAAN24 MART</div>
-          <div style="font-size: 10px; color: #475569;">Hazratganj, Lucknow • Cashier: Mayur Singh</div>
+          <div style="font-size: 10px; color: #525866;">Hazratganj, Lucknow • Cashier: Mayur Singh</div>
         </div>
         <div id="sim-receipt-items-table" style="margin-bottom: 8px;"></div>
         <div style="border-top: 1px dashed #64748B; padding-top: 8px; display: flex; justify-content: space-between; font-weight: 800; font-size: 13px;">
           <span>GRAND TOTAL</span>
           <span id="sim-receipt-grand">₹390</span>
         </div>
-        <div style="text-align: center; font-size: 10px; color: #475569; margin-top: 10px;">MyDukaan24 • Thank You!</div>
+        <div style="text-align: center; font-size: 10px; color: #525866; margin-top: 10px;">MyDukaan24 • Thank You!</div>
       </div>
       <button type="button" class="lp-btn btn-cta-primary" style="width: 100%; margin-top: 14px;" onclick="SimPOS.closeModals()">Done</button>
     </div>
   </div>
 
-  <!-- Zero-Guide SaaS Authentication Modal -->
+  <!-- Authentication Modal -->
   <div id="lp-auth-modal" class="lp-auth-backdrop" onclick="if (event.target === this) LandingAuth.closeModal()">
     <div id="lp-auth-modal-card" class="lp-auth-modal" role="dialog" aria-modal="true" aria-labelledby="lp-auth-title"></div>
   </div>
@@ -998,12 +911,12 @@
                 <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
                   <span style="font-size: 18px;">${p.icon}</span>
                   <div style="min-width: 0;">
-                    <div style="font-size: 12.5px; font-weight: 700; color: #FFFFFF; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${p.name}</div>
+                    <div style="font-size: 12.5px; font-weight: 700; color: var(--lp-text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${p.name}</div>
                     <div style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">₹${p.price} × ${entry.qty}</div>
                   </div>
                 </div>
                 <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-                  <span class="tabular-nums" style="font-weight: 800; color: #34D399; font-family: var(--font-mono); font-size: 13px;">₹${line}</span>
+                  <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); font-size: 13px;">₹${line}</span>
                   <div class="lp-qty-box">
                     <button type="button" class="lp-qty-btn" onclick="SimPOS.changeQty('${p.id}', -1)">−</button>
                     <span style="font-size: 12px; font-weight: 700; min-width: 14px; text-align: center;">${entry.qty}</span>
@@ -1036,9 +949,9 @@
             <div style="background: #FFFFFF; padding: 12px; border-radius: 14px; display: inline-block; margin-bottom: 12px;">
               <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(`upi://pay?pa=6306437348@upi&pn=MyDukaan24&am=${amt}`)}" alt="UPI QR" style="width: 170px; height: 170px;" />
             </div>
-            <div style="font-size: 17px; font-weight: 800; color: #34D399; font-family: var(--font-mono); margin-bottom: 12px;">Payable: ₹${amt}</div>
+            <div style="font-size: 17px; font-weight: 800; color: var(--lp-text-primary); font-family: var(--font-mono); margin-bottom: 12px;">Payable: ₹${amt}</div>
             <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-              <button type="button" class="lp-btn btn-cta-emerald" style="flex: 1 1 180px;" onclick="SimPOS.simulatePaymentSuccess()">✓ Confirm Live UPI</button>
+              <button type="button" class="lp-btn btn-cta-emerald" style="flex: 1 1 180px;" onclick="SimPOS.simulatePaymentSuccess()">Confirm Live UPI</button>
               <button type="button" class="lp-btn btn-cta-glass" style="flex: 1 1 90px;" onclick="SimPOS.closeModals()">Close</button>
             </div>
           `;
@@ -1054,8 +967,7 @@
         if (body) {
           body.innerHTML = `
             <div style="padding: 18px 8px;">
-              <div style="font-size: 46px; margin-bottom: 10px;">✅</div>
-              <div style="font-size: 19px; font-weight: 800; color: #34D399; margin-bottom: 6px;">₹${amt} Confirmed Live</div>
+              <div style="font-size: 19px; font-weight: 800; color: var(--lp-success); margin-bottom: 6px;">₹${amt} Confirmed Live</div>
               <div style="font-size: 13px; color: var(--lp-text-secondary); margin-bottom: 16px;">UPI settlement logged cleanly in store ledger.</div>
               <button type="button" class="lp-btn btn-cta-primary" style="width: 100%;" onclick="SimPOS.closeModals()">Continue</button>
             </div>
@@ -1164,9 +1076,9 @@
       setChartRange(range) {
         document.querySelectorAll('[data-range]').forEach(b => b.classList.toggle('active', b.dataset.range === range));
         const presets = {
-          today: { head: '₹1,42,890 <span style="font-size:13px;color:#34D399;">+24.6%</span>', upi: 56, cash: 28, card: 16, endY: 22, path: 'M10 120 L85 95 L160 105 L235 60 L310 72 L385 32 L450 22' },
-          week:  { head: '₹8,94,300 <span style="font-size:13px;color:#34D399;">+31.2%</span>', upi: 61, cash: 24, card: 15, endY: 16, path: 'M10 112 L85 88 L160 76 L235 84 L310 46 L385 38 L450 16' },
-          month: { head: '₹36,48,500 <span style="font-size:13px;color:#34D399;">+38.9%</span>', upi: 64, cash: 21, card: 15, endY: 12, path: 'M10 130 L85 110 L160 92 L235 74 L310 52 L385 34 L450 12' }
+          today: { head: '₹1,42,890 <span class="lp-trend-pill-up">+24.6%</span>', upi: 56, cash: 28, card: 16, endY: 22, path: 'M10 120 L85 95 L160 105 L235 60 L310 72 L385 32 L450 22' },
+          week:  { head: '₹8,94,300 <span class="lp-trend-pill-up">+31.2%</span>', upi: 61, cash: 24, card: 15, endY: 16, path: 'M10 112 L85 88 L160 76 L235 84 L310 46 L385 38 L450 16' },
+          month: { head: '₹36,48,500 <span class="lp-trend-pill-up">+38.9%</span>', upi: 64, cash: 21, card: 15, endY: 12, path: 'M10 130 L85 110 L160 92 L235 74 L310 52 L385 34 L450 12' }
         };
         const p = presets[range] || presets.today;
         const h = document.getElementById('lp-chart-headline');
@@ -1348,18 +1260,18 @@
               <span class="lp-section-tag" style="margin-bottom:0;">${d.tag}</span>
               <img src="assets/logo.svg" style="width:28px;height:28px;border-radius:8px;" alt="MD24 Crest" />
             </div>
-            <h3 style="font-family:var(--font-heading);font-size:clamp(20px,3vw,26px);font-weight:800;color:#FFFFFF;margin-bottom:10px;">${d.title}</h3>
+            <h3 style="font-family:var(--font-heading);font-size:clamp(20px,3vw,26px);font-weight:700;color:var(--lp-text-primary);margin-bottom:10px;letter-spacing:-0.02em;">${d.title}</h3>
             <p style="font-size:14.5px;color:var(--lp-text-secondary);line-height:1.65;">${d.desc}</p>
             <div class="lp-engine-highlights">${bulletsHtml}</div>
           </div>
           <div class="lp-engine-metrics">
-            <div class="lp-engine-metric"><div style="font-family:var(--font-mono);font-size:17px;font-weight:800;color:#60A5FA;">${d.m1[0]}</div><div style="font-size:11px;color:var(--lp-text-muted);margin-top:2px;">${d.m1[1]}</div></div>
-            <div class="lp-engine-metric"><div style="font-family:var(--font-mono);font-size:17px;font-weight:800;color:#34D399;">${d.m2[0]}</div><div style="font-size:11px;color:var(--lp-text-muted);margin-top:2px;">${d.m2[1]}</div></div>
-            <div class="lp-engine-metric"><div style="font-family:var(--font-mono);font-size:17px;font-weight:800;color:#FB923C;">${d.m3[0]}</div><div style="font-size:11px;color:var(--lp-text-muted);margin-top:2px;">${d.m3[1]}</div></div>
+            <div class="lp-engine-metric"><div style="font-family:var(--font-mono);font-size:17px;font-weight:700;color:var(--lp-cobalt);">${d.m1[0]}</div><div style="font-size:11px;color:var(--lp-text-muted);margin-top:2px;">${d.m1[1]}</div></div>
+            <div class="lp-engine-metric"><div style="font-family:var(--font-mono);font-size:17px;font-weight:700;color:var(--lp-moss);">${d.m2[0]}</div><div style="font-size:11px;color:var(--lp-text-muted);margin-top:2px;">${d.m2[1]}</div></div>
+            <div class="lp-engine-metric"><div style="font-family:var(--font-mono);font-size:17px;font-weight:700;color:var(--lp-text-primary);">${d.m3[0]}</div><div style="font-size:11px;color:var(--lp-text-muted);margin-top:2px;">${d.m3[1]}</div></div>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a href="app.html" class="lp-btn btn-cta-primary btn-sheen">⚡ Launch This Module →</a>
-            <button type="button" class="lp-btn btn-cta-emerald" onclick="LandingAuth.openModal('signup')">🔐 Sign Up Free</button>
+            <a href="app.html" class="lp-btn btn-cta-primary">Launch Module →</a>
+            <button type="button" class="lp-btn btn-cta-glass" onclick="LandingAuth.openModal('signup')">Sign Up Free</button>
           </div>
         `;
       }
@@ -1662,8 +1574,8 @@
               <div style="display:flex;align-items:center;gap:10px;">
                 <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width:40px;height:40px;border-radius:11px;" alt="MyDukaan24" />
                 <div>
-                  <div style="font-size:11px;font-weight:800;color:#34D399;text-transform:uppercase;">● Cloud Store Connected</div>
-                  <h2 id="lp-auth-title" style="font-size:19px;font-weight:800;color:#FFFFFF;">Store Account Active</h2>
+                  <div style="font-size:11px;font-weight:700;color:var(--lp-success);text-transform:uppercase;">Cloud Store Connected</div>
+                  <h2 id="lp-auth-title" style="font-size:19px;font-weight:700;color:var(--lp-text-primary);">Store Account Active</h2>
                 </div>
               </div>
               <button type="button" class="lp-auth-close" onclick="LandingAuth.closeModal()" aria-label="Close">✕</button>
@@ -1671,26 +1583,26 @@
             ${alertHtml}
             <div class="lp-auth-status-grid">
               <div class="lp-auth-status-cell">
-                <div style="font-size:10.5px;color:#94A3B8;text-transform:uppercase;">Owner</div>
-                <div style="font-size:12.5px;font-weight:700;color:#FFFFFF;overflow-wrap:anywhere;">${email}</div>
+                <div style="font-size:10.5px;color:var(--lp-text-muted);text-transform:uppercase;">Owner</div>
+                <div style="font-size:12.5px;font-weight:700;color:var(--lp-text-primary);overflow-wrap:anywhere;">${email}</div>
               </div>
               <div class="lp-auth-status-cell">
-                <div style="font-size:10.5px;color:#94A3B8;text-transform:uppercase;">Cloud Node</div>
-                <div style="font-size:12.5px;font-weight:700;color:#93C5FD;font-family:var(--font-mono);overflow-wrap:anywhere;">${pid}</div>
+                <div style="font-size:10.5px;color:var(--lp-text-muted);text-transform:uppercase;">Cloud Node</div>
+                <div style="font-size:12.5px;font-weight:700;color:var(--lp-cobalt);font-family:var(--font-mono);overflow-wrap:anywhere;">${pid}</div>
               </div>
               <div class="lp-auth-status-cell">
-                <div style="font-size:10.5px;color:#94A3B8;text-transform:uppercase;">Tenant Key</div>
-                <div style="font-size:12px;font-weight:700;color:#CBD5E1;font-family:var(--font-mono);">${uidShort}...</div>
+                <div style="font-size:10.5px;color:var(--lp-text-muted);text-transform:uppercase;">Tenant Key</div>
+                <div style="font-size:12px;font-weight:700;color:var(--lp-text-secondary);font-family:var(--font-mono);">${uidShort}...</div>
               </div>
               <div class="lp-auth-status-cell">
-                <div style="font-size:10.5px;color:#94A3B8;text-transform:uppercase;">Live Sync</div>
-                <div style="font-size:12px;font-weight:700;color:#34D399;">Active ✓</div>
+                <div style="font-size:10.5px;color:var(--lp-text-muted);text-transform:uppercase;">Live Sync</div>
+                <div style="font-size:12px;font-weight:700;color:var(--lp-success);">Active</div>
               </div>
             </div>
-            <a href="app.html" class="lp-btn btn-cta-primary btn-sheen" style="width:100%;margin-bottom:10px;">
-              🚀 Open Live POS Terminal →
+            <a href="app.html" class="lp-btn btn-cta-primary" style="width:100%;margin-bottom:10px;">
+              Open Live POS Terminal →
             </a>
-            <button type="button" class="lp-btn btn-cta-glass" style="width:100%;min-height:42px;border-color:rgba(244,63,94,0.45);color:#FECDD3;" onclick="LandingAuth.signOut()">
+            <button type="button" class="lp-btn btn-cta-glass" style="width:100%;min-height:42px;border-color:#FECACA;color:var(--lp-danger);" onclick="LandingAuth.signOut()">
               Sign Out
             </button>
           `;
@@ -1746,8 +1658,8 @@
             <div style="display:flex;align-items:center;gap:10px;">
               <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width:40px;height:40px;border-radius:11px;" alt="MyDukaan24" />
               <div>
-                <div style="font-size:11px;font-weight:800;color:#93C5FD;text-transform:uppercase;letter-spacing:0.06em;">MyDukaan24 Cloud ID</div>
-                <h2 id="lp-auth-title" style="font-size:19px;font-weight:800;color:#FFFFFF;">${isSignup ? 'Create Store Account' : 'Sign In to MyDukaan24'}</h2>
+                <div style="font-size:11px;font-weight:700;color:var(--lp-text-muted);text-transform:uppercase;letter-spacing:0.06em;">MyDukaan24 Cloud ID</div>
+                <h2 id="lp-auth-title" style="font-size:19px;font-weight:700;color:var(--lp-text-primary);">${isSignup ? 'Create Store Account' : 'Sign In to MyDukaan24'}</h2>
               </div>
             </div>
             <button type="button" class="lp-auth-close" onclick="LandingAuth.closeModal()" aria-label="Close">✕</button>

@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-accent="blue">
+<html lang="en" data-theme="light" data-accent="blue">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>MyDukkan24 — Enterprise Retail OS & Smart POS</title>
-  <meta name="description" content="Next-generation shop management platform with high-speed POS billing, barcode vision, Udhaar ledger, and retail analytics." />
+  <title>MyDukkan24 — Retail OS & Smart POS</title>
+  <meta name="description" content="Retail store management platform with high-speed POS billing, barcode vision, Udhaar ledger, and retail analytics." />
   
   <!-- Favicon: Official logo -->
   <link rel="icon" type="image/jpeg" href="assets/LOGO.jpeg" />
   <link rel="alternate icon" type="image/svg+xml" href="assets/logo.svg" />
   <link rel="apple-touch-icon" href="assets/LOGO.jpeg" />
 
-  <!-- Typography: Inter (UI & Financials) + JetBrains Mono -->
+  <!-- Typography: Plus Jakarta Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Core Stylesheets -->
   <link rel="stylesheet" href="css/style.css?v=9.3" />
@@ -52,7 +52,7 @@
           </select>
         </div>
         <button id="mobile-sidebar-role-btn" class="btn btn-secondary btn-sm" onclick="App.toggleRoleMode(); App.closeMobileSidebar();" style="width: 100%; justify-content: center; font-size: 11px; padding: 6px;">
-          🔒 Switch to Cashier Mode
+          Switch to Cashier Mode
         </button>
         <button class="btn btn-secondary btn-sm" data-owner-only="1" onclick="App.openCashDrawerModal(); App.closeMobileSidebar();" style="width: 100%; justify-content: center; font-size: 11px; padding: 6px;">
           <span class="status-dot-live" style="width: 6px; height: 6px;"></span>
@@ -198,9 +198,8 @@
         <div class="topbar-right">
           <!-- Language Selector -->
           <div class="lang-selector-chip">
-            <span style="font-size: 12px; margin-right: 3px;">🌐</span>
-            <select id="lang-selector-select" style="background: transparent; border: none; color: var(--text-primary); font-size: 11.5px; font-weight: 700; cursor: pointer; outline: none;" onchange="I18n.setLanguage(this.value)">
-              <option value="en">English</option>
+            <select id="lang-selector-select" style="background: transparent; border: none; color: var(--text-primary); font-size: 11.5px; font-weight: 600; cursor: pointer; outline: none;" onchange="I18n.setLanguage(this.value)">
+              <option value="en">EN</option>
               <option value="hi">हिन्दी</option>
               <option value="hinglish">Hinglish</option>
             </select>
@@ -208,20 +207,20 @@
 
           <!-- Role Switcher Pill (Owner <-> Cashier) -->
           <button type="button" class="role-mode-chip" id="topbar-role-chip" onclick="App.toggleRoleMode()" title="Switch between Owner Mode and Cashier Counter Lock">
-            👑 Owner Mode
+            Owner Mode
           </button>
 
           <!-- Live Store Counter Status & Day-End Cash Register Trigger -->
           <div class="counter-status-chip" data-owner-only="1" onclick="App.openCashDrawerModal()" title="View Today's Cash & UPI Register (F4)">
-            <span class="status-dot-live" style="width: 7px; height: 7px; background: #10B981; border-radius: 50%; box-shadow: 0 0 8px #10B981;"></span>
-            <span style="font-size: 11.5px; font-weight: 700; color: #10B981;">Counter #1 Active</span>
-            <span style="font-size: 10px; color: var(--text-muted); font-family: var(--font-mono);">[F4]</span>
+            <span class="status-dot-live" style="width: 7px; height: 7px; background: var(--success); border-radius: 50%;"></span>
+            <span style="font-size: 11.5px; font-weight: 600; color: var(--success);">Counter #1</span>
+            <span style="font-size: 10px; color: var(--text-muted); font-family: var(--font-mono);">F4</span>
           </div>
 
           <!-- Quick Fast New Bill Action -->
           <button class="btn btn-primary btn-sm topbar-new-sale-btn" onclick="App.navigate('pos')" title="New Bill (F2)">
-            <span class="sale-label-full">⚡ New Sale</span>
-            <span class="sale-label-short">⚡ Sale</span>
+            <span class="sale-label-full">+ New Sale</span>
+            <span class="sale-label-short">+ Sale</span>
           </button>
 
           <!-- Quick Barcode Scanner Trigger -->
