@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/landing.css?v=10.0" />
+  <link rel="stylesheet" href="css/landing.css?v=10.1" />
   <link rel="manifest" href="manifest.json" />
 </head>
 <body>
@@ -1496,29 +1496,29 @@
         const navBtn = document.getElementById('lp-nav-auth-btn');
         if (navBtn) {
           if (user) {
-            const shortName = this.escapeHtml(label.split('@')[0].slice(0, 14));
+            const shortName = this.escapeHtml(label.split('@')[0].slice(0, 10));
             navBtn.classList.add('signed-in');
             navBtn.innerHTML = `<span class="lp-auth-dot"></span><span>${shortName}</span>`;
           } else {
             navBtn.classList.remove('signed-in');
-            navBtn.innerHTML = `<span class="lp-auth-text-full">🔐 Sign In / Join</span><span class="lp-auth-text-short">🔐 Login</span>`;
+            navBtn.innerHTML = `<span class="lp-auth-text-full">Sign In</span><span class="lp-auth-text-short">Login</span>`;
           }
         }
 
         const drawerBtn = document.getElementById('lp-drawer-auth-btn');
         if (drawerBtn) {
           drawerBtn.innerHTML = user
-            ? `✅ Signed In: ${this.escapeHtml(label)}`
-            : `🔐 Sign In / Create Store Account`;
+            ? `Signed In: ${this.escapeHtml(label)}`
+            : `Sign In / Create Store Account`;
         }
 
         const heroBtn = document.getElementById('lp-hero-auth-btn');
         if (heroBtn) {
           if (user) {
-            heroBtn.innerHTML = `✅ Account Active (${this.escapeHtml(label.split('@')[0])})`;
+            heroBtn.innerHTML = `Account Active (${this.escapeHtml(label.split('@')[0])})`;
             heroBtn.onclick = () => this.openModal('signin');
           } else {
-            heroBtn.innerHTML = `🔐 Sign In / Create Store`;
+            heroBtn.innerHTML = `Sign In / Create Store`;
             heroBtn.onclick = () => this.openModal('signin');
           }
         }
@@ -1531,16 +1531,16 @@
               <span class="lp-auth-dot"></span>
               <span>Synced Store: <strong>${this.escapeHtml(label)}</strong></span>
               <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signin')">Manage</button>
-              <button type="button" class="lp-inline-action" style="border-color: rgba(244,63,94,0.5); color: #FECDD3;" onclick="LandingAuth.signOut()">Sign Out</button>
+              <button type="button" class="lp-inline-action" style="border-color: #FECACA; color: var(--lp-danger);" onclick="LandingAuth.signOut()">Sign Out</button>
             `;
           } else {
             accountBar.classList.remove('signed-in');
             accountBar.innerHTML = `
-              <span class="lp-pulse-dot" style="width:7px;height:7px;"></span>
-              <span><strong>${status.configured ? 'Cloud Sync Live:' : 'Live Cloud Store:'}</strong></span>
+              <span class="lp-pulse-dot"></span>
+              <span><strong>${status.configured ? 'Cloud Sync:' : 'Cloud Store:'}</strong></span>
               <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signin')">Sign In</button>
               <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signup')">Create Account</button>
-              <a href="#showcase" class="lp-inline-action" style="background: rgba(16,185,129,0.2); border-color: rgba(52,211,153,0.5);">Live AI Demo ↓</a>
+              <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-inline-action">Android APK ↓</a>
             `;
           }
         }

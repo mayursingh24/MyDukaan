@@ -120,6 +120,9 @@ button {
 .lp-shell {
   position: relative;
   z-index: 1;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 .lp-container {
@@ -127,6 +130,17 @@ button {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
+  min-width: 0;
+}
+
+.lp-auth-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--lp-success);
+  display: inline-block;
+  margin-right: 6px;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -1241,6 +1255,40 @@ button {
   }
   .lp-navbar {
     padding: 10px 14px;
+    gap: 8px;
+  }
+  .lp-brand {
+    gap: 8px;
+    min-width: 0;
+  }
+  .brand-logo-img {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+  }
+  .lp-brand-name {
+    font-size: 14.5px;
+    white-space: nowrap;
+  }
+  .lp-brand-tag {
+    display: none;
+  }
+  .lp-nav-actions {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .lp-nav-auth-btn,
+  .lp-nav-cta {
+    padding: 6px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+  }
+  .lp-mobile-menu-toggle {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
   }
   .lp-auth-text-full,
   .lp-cta-text-full {
@@ -1275,6 +1323,15 @@ button {
     grid-template-columns: 1fr 1fr;
     gap: 10px;
   }
+  .lp-terminal-frame,
+  .lp-terminal-body,
+  .lp-pos-workspace,
+  .lp-pos-workspace > *,
+  .lp-prod-card,
+  .lp-cart-panel {
+    min-width: 0;
+    max-width: 100%;
+  }
   .lp-terminal-bar,
   .lp-terminal-body,
   .lp-engine-stage,
@@ -1282,7 +1339,7 @@ button {
   .lp-platform-card,
   .lp-surface-card,
   .lp-auth-modal {
-    padding: 16px;
+    padding: 14px;
   }
   .lp-ai-form .lp-btn,
   .lp-quick-inquiry-form .lp-btn {
