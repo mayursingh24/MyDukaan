@@ -34,9 +34,8 @@
         </div>
 
         <nav class="lp-nav-links" aria-label="Primary Navigation">
-          <a href="#showcase" class="lp-nav-link">Terminal</a>
-          <a href="#engines" class="lp-nav-link">Capabilities</a>
-          <a href="#impact" class="lp-nav-link">Estimator</a>
+          <a href="#showcase" class="lp-nav-link">Live Demo</a>
+          <a href="#engines" class="lp-nav-link">Features</a>
           <a href="#download" class="lp-nav-link">Mobile App</a>
           <a href="#connect" class="lp-nav-link">Contact</a>
         </nav>
@@ -72,11 +71,10 @@
       </div>
 
       <div class="lp-mobile-drawer-links">
-        <a href="#showcase" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Live POS &amp; AI Terminal</span><span>→</span></a>
-        <a href="#engines" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Ten Retail Engines</span><span>→</span></a>
-        <a href="#impact" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Store Profit Estimator</span><span>→</span></a>
+        <a href="#showcase" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Live POS Demo</span><span>→</span></a>
+        <a href="#engines" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Features</span><span>→</span></a>
         <a href="#download" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Web PWA &amp; Android APK</span><span>↓</span></a>
-        <a href="#connect" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Direct Support</span><span>→</span></a>
+        <a href="#connect" class="lp-mobile-drawer-link" onclick="toggleLandingMobileNav()"><span>Contact</span><span>→</span></a>
       </div>
 
       <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; padding-top: 16px; border-top: 1px solid var(--lp-border);">
@@ -97,18 +95,15 @@
            1. EDITORIAL HERO STAGE (Ref 1 + Ref 2 Inspired)
            ================================================================ -->
       <section class="lp-hero">
-        <div class="lp-hero-watermark" aria-hidden="true">MyDukaan</div>
         <div class="lp-container">
           <div class="lp-hero-grid">
             <div class="lp-hero-copy">
-              <div class="lp-hero-index">(01) RETAIL OPERATING SYSTEM</div>
-
               <h1 class="lp-hero-h1">
-                Make Space For Smarter Counter Billing.
+                Billing, Stock &amp; Udhaar for Neighborhood Stores.
               </h1>
 
               <p class="lp-hero-sub">
-                Sub-second offline-first POS, loose-weight decimal checkout, dynamic UPI QR, Udhaar Khata, and practical Gemini AI — built for neighborhood Indian stores.
+                Fast offline-first POS billing, loose-weight checkout, UPI QR payments, Udhaar Khata, and GSTR-1 exports — built to run in any phone or counter browser.
               </p>
 
               <div class="lp-hero-actions">
@@ -119,7 +114,7 @@
                   Sign In / Create Store
                 </button>
                 <a href="#showcase" class="lp-btn btn-cta-glass">
-                  Try Interactive Demo
+                  Try Demo
                 </a>
               </div>
 
@@ -129,21 +124,6 @@
                 <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signin')">Sign In</button>
                 <button type="button" class="lp-inline-action" onclick="LandingAuth.openModal('signup')">Create Account</button>
                 <a href="assets/MyDukkan24-v4.apk" download="MyDukkan24-v4.apk" class="lp-inline-action">Android APK ↓</a>
-              </div>
-
-              <div class="lp-hero-stats-row">
-                <div class="lp-hero-stat">
-                  <div class="lp-hero-stat-val tabular-nums" data-count="0" data-suffix="ms">0 ms</div>
-                  <div class="lp-hero-stat-lbl">Offline Counter Write</div>
-                </div>
-                <div class="lp-hero-stat">
-                  <div class="lp-hero-stat-val tabular-nums">16 Langs</div>
-                  <div class="lp-hero-stat-lbl">Voice Cart NLU</div>
-                </div>
-                <div class="lp-hero-stat">
-                  <div class="lp-hero-stat-val tabular-nums">GSTR-1</div>
-                  <div class="lp-hero-stat-lbl">&amp; TallyPrime XML</div>
-                </div>
               </div>
             </div>
 
@@ -217,11 +197,10 @@
         <div class="lp-container">
           <div class="lp-section-head">
             <div>
-              <div class="lp-section-tag">(02) INTERACTIVE SANDBOX</div>
-              <h2 class="lp-section-h2">Test Billing, Gemini AI &amp; Analytics</h2>
+              <h2 class="lp-section-h2">Interactive Counter Demo</h2>
             </div>
             <a href="app.html" class="lp-btn btn-cta-primary">
-              Enter Full Store App →
+              Open Full App →
             </a>
           </div>
 
@@ -231,37 +210,18 @@
                 <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" alt="MyDukaan24 Terminal" />
                 <div>
                   <div style="font-size: 13.5px; font-weight: 700; color: var(--lp-text-primary);">MyDukaan24 Counter</div>
-                  <div style="font-size: 11px; color: var(--lp-success); font-family: var(--font-mono);">Server Connected (/api/gemini)</div>
+                  <div style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">POS &amp; Billing Preview</div>
                 </div>
               </div>
 
               <div class="lp-terminal-tabs" role="tablist">
                 <button type="button" class="lp-term-tab active" data-term-tab="pos" onclick="LiveTerminal.switchTab('pos')">POS &amp; UPI</button>
-                <button type="button" class="lp-term-tab" data-term-tab="ai" onclick="LiveTerminal.switchTab('ai')">Gemini Copilot</button>
-                <button type="button" class="lp-term-tab" data-term-tab="analytics" onclick="LiveTerminal.switchTab('analytics')">P&amp;L Telemetry</button>
+                <button type="button" class="lp-term-tab" data-term-tab="ai" onclick="LiveTerminal.switchTab('ai')">Store Assistant</button>
+                <button type="button" class="lp-term-tab" data-term-tab="analytics" onclick="LiveTerminal.switchTab('analytics')">P&amp;L Reports</button>
               </div>
             </div>
 
             <div class="lp-terminal-body">
-              <div class="lp-sim-kpi-grid">
-                <div class="lp-sim-kpi-card">
-                  <div class="lp-mini-kpi-label">COUNTER SALES</div>
-                  <div id="kpi-rev-counter" class="tabular-nums" style="font-size: 22px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 4px;">₹18,450</div>
-                </div>
-                <div class="lp-sim-kpi-card">
-                  <div class="lp-mini-kpi-label">ACTIVE SKUS</div>
-                  <div id="kpi-sku-counter" class="tabular-nums" style="font-size: 22px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 4px;">240 SKUs</div>
-                </div>
-                <div class="lp-sim-kpi-card">
-                  <div class="lp-mini-kpi-label">AI ENGINE</div>
-                  <div style="font-size: 19px; font-weight: 700; color: var(--lp-cobalt); font-family: var(--font-mono); margin-top: 5px;">Gemini 3.8</div>
-                </div>
-                <div class="lp-sim-kpi-card">
-                  <div class="lp-mini-kpi-label">SETTLEMENT</div>
-                  <div style="font-size: 19px; font-weight: 700; color: var(--lp-moss); font-family: var(--font-mono); margin-top: 5px;">Instant UPI</div>
-                </div>
-              </div>
-
               <!-- TAB 1: Live POS & Dynamic UPI -->
               <div class="lp-term-pane active" id="term-pane-pos">
                 <div class="lp-pos-workspace" id="sim-workspace">
@@ -286,10 +246,7 @@
                     <div class="lp-sim-products-grid">
                       <button type="button" class="lp-prod-card" data-pid="p1" onclick="SimPOS.addItem('p1')">
                         <div>
-                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89010303</span>
-                            <span class="lp-moss-badge">-13%</span>
-                          </div>
+                          <div style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted); margin-bottom: 6px;">89010303</div>
                           <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Aashirvaad Atta 5kg</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
@@ -300,10 +257,7 @@
 
                       <button type="button" class="lp-prod-card" data-pid="p2" onclick="SimPOS.addItem('p2')">
                         <div>
-                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89060072</span>
-                            <span class="lp-moss-badge">-14%</span>
-                          </div>
+                          <div style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted); margin-bottom: 6px;">89060072</div>
                           <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Fortune Oil 1L</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
@@ -314,10 +268,7 @@
 
                       <button type="button" class="lp-prod-card" data-pid="p3" onclick="SimPOS.addItem('p3')">
                         <div>
-                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89012620</span>
-                            <span class="lp-moss-badge">-5%</span>
-                          </div>
+                          <div style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted); margin-bottom: 6px;">89012620</div>
                           <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Amul Butter 500g</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
@@ -328,10 +279,7 @@
 
                       <button type="button" class="lp-prod-card" data-pid="p4" onclick="SimPOS.addItem('p4')">
                         <div>
-                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89010520</span>
-                            <span class="lp-moss-badge">-11%</span>
-                          </div>
+                          <div style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted); margin-bottom: 6px;">89010520</div>
                           <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Tata Tea Gold 500g</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
@@ -342,10 +290,7 @@
 
                       <button type="button" class="lp-prod-card" data-pid="p5" onclick="SimPOS.addItem('p5')">
                         <div>
-                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">89010300</span>
-                            <span class="lp-moss-badge">-12%</span>
-                          </div>
+                          <div style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted); margin-bottom: 6px;">89010300</div>
                           <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Surf Excel 1kg</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
@@ -356,10 +301,7 @@
 
                       <button type="button" class="lp-prod-card" data-pid="p6" onclick="SimPOS.addItem('p6')">
                         <div>
-                          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-                            <span style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted);">76222014</span>
-                            <span class="lp-moss-badge">-14%</span>
-                          </div>
+                          <div style="font-size: 10px; font-family: var(--font-mono); color: var(--lp-text-muted); margin-bottom: 6px;">76222014</div>
                           <div style="font-size: 13px; font-weight: 700; color: var(--lp-text-primary);">Dairy Milk Silk</div>
                         </div>
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;">
@@ -499,11 +441,10 @@
         <div class="lp-container">
           <div class="lp-section-head">
             <div>
-              <div class="lp-section-tag">(03) SYSTEM ARCHITECTURE</div>
-              <h2 class="lp-section-h2">Ten Specialized Retail Engines in One URL</h2>
+              <h2 class="lp-section-h2">Everything You Need at the Counter</h2>
             </div>
             <button type="button" class="lp-btn btn-cta-primary" onclick="LandingAuth.openModal('signup')">
-              Activate Free Store
+              Create Free Store
             </button>
           </div>
 
@@ -559,54 +500,6 @@
       <!-- ================================================================
            4. ROI & TIME SAVINGS ESTIMATOR
            ================================================================ -->
-      <section class="lp-section" id="impact">
-        <div class="lp-container">
-          <div class="lp-impact-card">
-            <div class="lp-section-head" style="margin-bottom: 18px;">
-              <div>
-                <div class="lp-section-tag">(04) COUNTER IMPACT</div>
-                <h2 class="lp-section-h2">Estimate Counter Time &amp; Credit Recovery</h2>
-              </div>
-              <span id="roi-cust-val" class="lp-brand-tag" style="font-size: 13px; padding: 6px 14px; color: #FFFFFF; background: var(--lp-ink); border-color: var(--lp-ink);">140 Bills / Day</span>
-            </div>
-
-            <input type="range" min="30" max="500" step="10" value="140" class="lp-slider" id="roi-slider" aria-label="Daily Customer Bills Slider" oninput="updateRoiCalc(this.value)" />
-            <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--lp-text-muted); font-family: var(--font-mono);">
-              <span>30 Bills</span>
-              <span>250 Bills</span>
-              <span>500 Bills</span>
-            </div>
-
-            <div class="lp-impact-kpis">
-              <div class="lp-impact-stat">
-                <div class="lp-mini-kpi-label">TIME SAVED / MO</div>
-                <div id="roi-time-saved" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 6px;">105 Hours</div>
-              </div>
-              <div class="lp-impact-stat">
-                <div class="lp-mini-kpi-label">CREDIT PROTECTED</div>
-                <div id="roi-udh-saved" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-success); font-family: var(--font-mono); margin-top: 6px;">₹22,050</div>
-              </div>
-              <div class="lp-impact-stat">
-                <div class="lp-mini-kpi-label">CHECKOUT VELOCITY</div>
-                <div id="roi-speed-boost" class="tabular-nums" style="font-size: 24px; font-weight: 700; color: var(--lp-cobalt); font-family: var(--font-mono); margin-top: 6px;">4.2x Faster</div>
-              </div>
-              <div class="lp-impact-stat">
-                <div class="lp-mini-kpi-label">PLATFORM PLAN</div>
-                <div style="font-size: 24px; font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); margin-top: 6px;">₹0 / Free</div>
-              </div>
-            </div>
-
-            <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; margin-top: 22px;">
-              <button type="button" class="lp-btn btn-cta-glass" onclick="LandingAuth.openModal('signup')">Create Cloud Store</button>
-              <a href="app.html" class="lp-btn btn-cta-primary">Launch Live POS →</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           5. MULTI-DEVICE PWA & ANDROID SUITE
-           ================================================================ -->
       <section class="lp-section" id="download">
         <div class="lp-container">
           <div class="lp-platform-card">
@@ -614,7 +507,6 @@
               <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
                 <img src="assets/LOGO.jpeg" onerror="this.src='assets/logo.svg'" style="width: 52px; height: 52px; border-radius: 14px; border: 1px solid var(--lp-border); flex-shrink: 0;" alt="MyDukaan24 App Crest" />
                 <div>
-                  <div class="lp-section-tag" style="margin-bottom: 2px;">(05) MULTI-DEVICE SUITE</div>
                   <h2 style="font-family: var(--font-heading); font-size: clamp(22px, 3vw, 30px); font-weight: 700; color: var(--lp-text-primary); letter-spacing: -0.02em;">Desktop, Tablet &amp; Android Ready</h2>
                 </div>
               </div>
@@ -870,7 +762,7 @@
       toggleAudio() {
         SimAudio.enabled = !SimAudio.enabled;
         const btn = document.getElementById('sim-audio-btn');
-        if (btn) btn.textContent = SimAudio.enabled ? '🔊 Sound ON' : '🔇 Muted';
+        if (btn) btn.textContent = SimAudio.enabled ? 'Sound ON' : 'Muted';
       },
 
       simulateBarcodeGun() {
@@ -908,12 +800,9 @@
             count += entry.qty;
             return `
               <div class="lp-cart-row">
-                <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
-                  <span style="font-size: 18px;">${p.icon}</span>
-                  <div style="min-width: 0;">
-                    <div style="font-size: 12.5px; font-weight: 700; color: var(--lp-text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${p.name}</div>
-                    <div style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">₹${p.price} × ${entry.qty}</div>
-                  </div>
+                <div style="min-width: 0;">
+                  <div style="font-size: 12.5px; font-weight: 700; color: var(--lp-text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${p.name}</div>
+                  <div style="font-size: 11px; color: var(--lp-text-muted); font-family: var(--font-mono);">₹${p.price} × ${entry.qty}</div>
                 </div>
                 <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
                   <span class="tabular-nums" style="font-weight: 700; color: var(--lp-text-primary); font-family: var(--font-mono); font-size: 13px;">₹${line}</span>
@@ -1103,7 +992,7 @@
     const EngineExplorer = {
       data: {
         billing: {
-          tag: '⚡ ENGINE 01 • INSTANT POS',
+          tag: '01 • INSTANT POS',
           title: '5-Second Counter Checkout with Dynamic UPI QR',
           desc: 'Auto-calculates MRP discounts, GST slabs, cash change, and generates amount-locked UPI QR codes plus 80mm/58mm thermal bills and WhatsApp shares.',
           highlights: [
@@ -1117,7 +1006,7 @@
           m3: ['80mm / 58mm', 'Thermal Ready']
         },
         loose: {
-          tag: '⚖️ ENGINE 02 • LOOSE & MULTI-QUEUE',
+          tag: '02 • LOOSE & MULTI-QUEUE',
           title: 'Loose-Weight Precision & Held Customer Queue',
           desc: 'Sell loose grains, pulses, and oils in decimals (250g, 500g, 1.5kg) without cluttering sealed packets, and park busy carts while serving the next buyer.',
           highlights: [
@@ -1131,7 +1020,7 @@
           m3: ['1-Click', 'Sales Return']
         },
         voice: {
-          tag: '🎙️ ENGINE 03 • MULTILINGUAL VOICE',
+          tag: '03 • MULTILINGUAL VOICE',
           title: '16-Language Voice Billing in Hindi & Regional Scripts',
           desc: 'Speak naturally in Hindi, Hinglish, Marathi, Bengali, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Urdu, or English — AI fills the cart.',
           highlights: [
@@ -1145,7 +1034,7 @@
           m3: ['Offline', 'Script Engine']
         },
         vision: {
-          tag: '📷 ENGINE 04 • OPTICAL BARCODE AI',
+          tag: '04 • BARCODE SCANNING',
           title: 'Camera Vision, Gun Scanner & Product Enrichment',
           desc: 'Instant EAN/UPC detection via mobile camera or USB laser scanner gun, enriched live with Open Food Facts, GS1 India, and Gemini lookup.',
           highlights: [
@@ -1159,7 +1048,7 @@
           m3: ['SVG Print', 'Shelf Stickers']
         },
         ocr: {
-          tag: '🧾 ENGINE 05 • BILL OCR & GRN',
+          tag: '05 • BILL OCR & GRN',
           title: 'AI Paper Bill Photo Scanner & Wholesale Ledgers',
           desc: 'Snap a photo of any handwritten or printed distributor invoice — Gemini Vision extracts every line item, cost rate, and GST slab straight into stock.',
           highlights: [
@@ -1173,7 +1062,7 @@
           m3: ['FIFO', 'Vendor Dues']
         },
         khata: {
-          tag: '📒 ENGINE 06 • CREDIT & CRM',
+          tag: '06 • CREDIT & CRM',
           title: 'Udhaar Khata Recovery Ledger & Loyalty CRM',
           desc: 'Separate workspaces for pending-due credit collection (with 1-click WhatsApp UPI reminders) and Gold/Silver/Bronze customer loyalty profiles.',
           highlights: [
@@ -1187,7 +1076,7 @@
           m3: ['VIP Tiers', 'Loyalty CRM']
         },
         expiry: {
-          tag: '📦 ENGINE 07 • EXPIRY & BULK OPS',
+          tag: '07 • EXPIRY & BULK OPS',
           title: '7-Day Expiry Radar, Bulk CSV & Print Reports',
           desc: 'Protect perishable dairy and FMCG margins with automatic ≤7-day expiry alerts, bulk 500-SKU CSV/Excel import, and full printable registers.',
           highlights: [
@@ -1201,7 +1090,7 @@
           m3: ['A4 + 80mm', 'Print Engine']
         },
         pnl: {
-          tag: '📈 ENGINE 08 • PROFIT & GST FILING',
+          tag: '08 • PROFIT & GST FILING',
           title: 'GSTR-1 Tax Slabs, TallyPrime XML & Live Net P&L',
           desc: 'Real-time COGS calculation, daily expense deduction, 0%/5%/12%/18% GSTR-1 invoice summaries, and 1-click CA-ready TallyPrime XML exports.',
           highlights: [
@@ -1215,7 +1104,7 @@
           m3: ['Net P&L', 'Live Curve']
         },
         staff: {
-          tag: '🔐 ENGINE 09 • RBAC & TEAM PAYROLL',
+          tag: '09 • RBAC & TEAM PAYROLL',
           title: 'Owner/Cashier Mode Lock & 31-Day Staff Attendance',
           desc: 'Switch counters to PIN-locked Cashier Mode to protect profits and settings while tracking staff attendance and prorated monthly salaries.',
           highlights: [
@@ -1229,7 +1118,7 @@
           m3: ['Auto-Calc', 'Payroll Sheet']
         },
         cloud: {
-          tag: '☁️ ENGINE 10 • CLOUD & OFFLINE PWA',
+          tag: '10 • CLOUD & OFFLINE PWA',
           title: '0ms Offline Billing with Per-Owner Firebase Sync',
           desc: 'Keep billing smoothly through internet cuts with IndexedDB persistence, syncing cleanly to UID-isolated Firestore across multiple branches.',
           highlights: [
